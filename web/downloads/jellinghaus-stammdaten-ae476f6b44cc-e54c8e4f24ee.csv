@@ -18,7 +18,7 @@ lr_0117_016;afuüdern, sik;sich zwecklos abmühen.;afuüdern, sik;sich zwecklos 
 lr_0117_017;åch!;ach;åch!;ach;12;åch!=ach 12.;117;a;;no;confirmed;;no
 lr_0117_018;ächelken, n.;Blutegel;ächelken, n.;Blutegel;77;ächelken, n.=Blutegel 77.;117;a;;no;confirmed;;no
 lr_0117_019;achter;hinter, hinten.;achter;hinter, hinten;;achter=hinter, hinten.;117;a;;no;confirmed;;no
-lr_0117_020;achterfot, f.;der Hintere;æ̊̅chterfot, f.;der Hintere;10, 40;achterfot, f. der Hintere 10, 40.;117;a;;no;confirmed;checked_no_change;no
+lr_0117_020;achterfot, f.;der Hintere;achterfot, f.;der Hintere;10, 40;achterfot, f. der Hintere 10, 40.;117;a;;no;confirmed;checked_no_change;no
 lr_0117_021;achterkamsel, kāmerfak, n.;der bewohnte hintere Theil des Bauernhauses.;achterkiamsel, kāmerfak, n.;der bewohnte hintere Theil des Bauernhauses;;achterkamsel, kāmerfak, n.=der bewohnte hintere Theil des Bauernhauses.;117;a;;no;confirmed;corrected;no
 lr_0117_022;achuilen;essen (jüd.);achuilen;essen (jüd.);67;achuilen=essen (jüd.) 67.;117;a;;no;confirmed;;no
 lr_0117_023;ai!;ei!;ai!;ei!;23, 83;ai!=ei! 23, 83.;117;a;;no;confirmed;;no
@@ -225,7 +225,7 @@ lr_0120_019;biuk, m.;Bauch;biuk, m.;Bauch;29;biuk, m.=Bauch 29.;120;a;;no;confir
 lr_0120_020;biur', m.;Bauer;biur', m.;Bauer;30, 76;biur', m.=Bauer 30, 76.;120;a;;no;confirmed;;no
 lr_0120_021;biustern;bumsen;biustern;bumsen;99;biustern=bumsen 99.;120;a;;no;confirmed;;no
 lr_0120_022;bīwen, bīwern;beben;bīwen, bīwern;beben;15, 96, 98;bīwen, bīwern=beben 15, 96, 98.;120;a;bīwern;no;confirmed;;no
-lr_0120_023;bīwerken (auch ī), n.;Heidelbeere;bīwerken (auch ī), n.;Heidelbeere;7, 15;bīwerken (auch ī), n.=Heidelbeere 7, 15.;120;a;;no;confirmed;;no
+lr_0120_023;bīwerken (auch ī), n.;Heidelbeere;bīwerken, n.;Heidelbeere;7, 15;bīwerken (auch ī), n.=Heidelbeere 7, 15.;120;a;;no;confirmed;;no
 lr_0120_024;blåf, blåw;blau;blæ̊f, blæ̊w;blau;52, 53, 79;blåf, blåw=blau 52, 53, 79.;120;a;blæ̊f;no;corrected;corrected;no
 lr_0120_025;blāge, f.;Kind (Sch.);blāge, f.;Kind (Sch.);15, 63, 74;blāge, f.=Kind (Sch.) 15, 63, 74.;120;a;;no;confirmed;;no
 lr_0120_026;blak, n.;Tinte;blak, n.;Tinte;6, 65, 73;blak, n.=Tinte 6, 65, 73.;120;a;;no;confirmed;;no
@@ -355,7 +355,7 @@ lr_0122_006;buürunge, f.;Hebung, Hausrichtung;buürunge, f.;Hebung, Hausrichtun
 lr_0122_007;dåf;taub;dæ̊f;taub;12, 51;dåf=taub 12, 51.;122;a;;no;corrected;corrected;no
 lr_0122_008;dåf, dåw, m.;der Thau;dæ̊f, dæ̊w, m.;der Thau;53;dåf, dåw, m.=der Thau 53.;122;a;dæ̊f;no;confirmed;corrected;no
 lr_0122_009;däftich;gediegen, kräftich;däftich;gediegen, kräftich;51;däftich=gediegen, kräftich 51.;122;a;;no;confirmed;;no
-lr_0122_010;dach, m.;Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute;dach, m.;Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute;13, 63, 72;dach, m.=Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute 13, 63, 72.;122;a;;no;confirmed;;no
+lr_0122_010;dach, m.;Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute;dach, m.;Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute;13, 63, 72;dach, m.=Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute 13, 63, 72.;122;a;;no;confirmed;;yes
 lr_0122_011;dåch;doch;dåch;doch;12, 67;dåch=doch 12, 67.;122;a;;no;confirmed;;no
 lr_0122_012;dächt, m.;Docht;dächt, m.;Docht;11;dächt, m.=Docht 11.;122;a;;no;confirmed;;no
 lr_0122_013;dåchter, -der, f.;Tochter;dåchter, dochder, f.;Tochter;12, 67, 77;dåchter, -der, f.=Tochter 12, 67, 77.;122;a;dåchter;no;confirmed;;no
@@ -1325,7 +1325,7 @@ lr_0135_021;krīgel, kriegel;munter, lebhaft;krīgel, kriegel;munter, lebhaft;15
 lr_0135_022;kricheln, kröchen;hüsteln;kricheln, kröchen;hüsteln;67, 98;kricheln, kröchen=hüsteln 67, 98.;135;a;kricheln;no;confirmed;;no
 lr_0135_023;krijeol, m.;Geschrei;krijeol, m.;Geschrei;68;krijeol, m.=Geschrei 68.;135;a;;no;confirmed;;no
 lr_0135_024;krijeolen;schreien;krijeolen;schreien;44;krijeolen=schreien 44.;135;a;;no;confirmed;;no
-lr_0135_025;krikhoenken, auch trikh., n.;Wasserhuhn;krikhoenken, auch trikh., n.;Wasserhuhn;65;krikhoenken, auch trikh., n.= Wasserhuhn 65.;135;a;;no;confirmed;;no
+lr_0135_025;krikhoenken, auch trikh., n.;Wasserhuhn;krikhoenken, auch trikhoenken, n.;Wasserhuhn;65;krikhoenken, auch trikh., n.= Wasserhuhn 65.;135;a;;no;confirmed;;yes
 lr_0135_026;krimpen, stv.;krimpen;krimpen, stv.;krimpen (Schrumpfen von Textilien);8, 13, 86;krimpen, stv.=krimpen 8, 13, 86.;135;a;;no;corrected;;no
 lr_0135_027;krink, m.;Kreis;krink, m.;Kreis;43, 65, 69;krink, m.=Kreis 43, 65, 69.;135;a;;no;confirmed;;no
 lr_0135_028;krīsken;kreischen.;krīsken;kreischen;;krīsken=kreischen.;135;a;;no;confirmed;;no
@@ -1382,7 +1382,7 @@ hr_0136_005;kuppel, f.;Brautschmuck.;kuppel, f.;Brautschmuck;;kuppel, f.=Brautsc
 hr_0136_006;küs, auch kǖs!;Scheuchruf gegen Hühner.;küs, auch kǖs!;Scheuchruf gegen Hühner;;küs, auch kǖs! Scheuchruf gegen Hühner.;136;a;;no;confirmed;;no
 hr_0136_007;küssen;küssen (hd.);küssen;küssen (hd.);60;küssen=küssen (hd.) 60.;136;a;;no;confirmed;;no
 hr_0136_008;kuſſelich;unsauber;kuſſelich;unsauber;8, 61;kuſſelich=unsauber 8, 61.;136;a;;no;confirmed;;no
-hr_0136_009;küffeln;kreiseln;küffeln;kreiseln;65;küffeln=kreiseln 65.;136;a;;no;confirmed;;no
+hr_0136_009;küſſeln;kreiseln;küſſeln;kreiseln;65;küſſeln=kreiseln 65.;136;a;;no;confirmed;;no
 hr_0136_010;kutske, f.;Kutsche;kutske, f.;Kutsche;60;kutske, f.=Kutsche 60.;136;a;;no;confirmed;;no
 hr_0136_011;kuüken, n.;Küken;kuüken, n.;Küken;30;kuüken, n.=Küken 30.;136;a;;no;confirmed;;no
 hr_0136_012;kuüle, f.;Keule;kuüle, f.;Keule;30;kuüle, f.=Keule 30.;136;a;;no;confirmed;;no
@@ -1414,7 +1414,7 @@ hr_0136_037;lairs, pl.;die Wangen. „o gum, o gum, wat hät dat huüt for lairs
 hr_0136_038;lairlecht;munter, von hellem Gesicht.;lairlecht;munter, von hellem Gesicht;;lairlecht=munter, von hellem Gesicht.;136;b;;no;confirmed;;no
 hr_0136_039;lair', f.;Lehre;lair', f.;Lehre;43, 74;lair', f.=Lehre 43, 74.;136;b;;no;confirmed;;no
 hr_0136_040;lair'n;lernen, lehren;lair'n;lernen, lehren;24, 44, 96;lair'n=lernen, lehren 24, 44, 96.;136;b;;no;confirmed;;no
-hr_0136_041;låiwe, f. „met l. lå̂den“;zufrieden lassen.;låiwe, f. „met l. lå̂den“;zufrieden lassen;;låiwe, f. „met l. lå̂den“=zufrieden lassen.;136;b;;no;confirmed;;no
+hr_0136_041;låiwe, f. „met l. lå̂den“;zufrieden lassen.;låiwe, f. „met l. lå̂den“;zufrieden lassen;;låiwe, f. „met l. lå̂den“=zufrieden lassen.;136;b;„met l. lå̂den“;no;confirmed;;no
 hr_0136_042;låiweslussen, n.;Gelüst;låiweslussen, n.;Gelüst;60;låiweslussen, n.=Gelüst 60.;136;b;;no;confirmed;;no
 hr_0136_043;lak;schlaff;lak;schlaff;6, 80;lak=schlaff 6, 80.;136;b;;no;confirmed;;no
 hr_0136_044;låk, n.;Loch;låk, n.;Loch;12, 13, 64;låk, n.=Loch 12, 13, 64.;136;b;;no;confirmed;;no
@@ -1648,7 +1648,7 @@ lr_0139_044;nå̂del, f.;Nadel;nå̂del, f.;Nadel;55;nå̂del, f.=Nadel 55.;139;
 lr_0139_045;naffel, m.;Nabel;naffel, m.;Nabel;51;naffel, m.=Nabel 51.;139;b;;no;;;no
 lr_0139_046;nāgel, m.;Nagel;nāgel, m.;Nagel;37, 78;nāgel, m.=Nagel 37, 78.;139;b;;no;;;no
 lr_0139_047;naggen;nagen;naggen;nagen;66, 95;naggen=nagen 66, 95.;139;b;;no;;;no
-lr_0139_048;nachtmār', -'n, f.;Alp;nachtmār', nactmar'n, f.;Alb;19, 76;nachtmār', -'n, f.=Alp 19, 76.;139;b;nachtmār';no;;corrected;no
+lr_0139_048;nachtmār', -'n, f.;Alp;nachtmār', nachtmar'n, f.;Alb;19, 76;nachtmār', -'n, f.=Alp 19, 76.;139;b;nachtmār';no;;corrected;no
 lr_0139_049;nachtmisse, f.;Abendbrod.;nachtmisse, f.;Abendbrod;;nachtmisse, f.=Abendbrod.;139;b;;no;;;no
 lr_0139_050;nai;nein;nai;nein;24;nai=nein 24.;139;b;;no;;;no
 lr_0139_051;naig'de, f.;Nähe;naig'de, f.;Nähe;63;naig'de, f.=Nähe 63.;139;b;;no;;;no
@@ -1704,7 +1704,7 @@ hr_0140_021;not, f.;Nuss;not, f.;Nuss;10, 40, 74;not, f.=Nuss 10, 40, 74.;140;a;
 hr_0140_022;nuarf, nuorf, m.;der Rasen;nuarf, nuorf, m.;der Rasen;39, 44;nuarf, nuorf, m.=der Rasen 39, 44.;140;a;nuorf;no;;;no
 hr_0140_023;nüdde, adv.;tüchtig, beträchtlich, sehr;nüdde, adv.;tüchtig, beträchtlich, sehr;13, 80;nüdde, adv.=tüchtig, beträchtlich, sehr 13, 80.;140;a;;no;confirmed;;no
 hr_0140_024;nuffen;leise knurren;nuffen;leise knurren;95;nuffen=leise knurren 95.;140;a;;no;confirmed;;no
-hr_0140_025;nuiendüür, f.;Scheunenthür des Bauernhauses.;nuiendüür, f.;Deelentür im Bauernhaus (große Tür unter dem Giebel);;nuiendüür, f.=Scheunenthür des Bauernhauses.;140;a;;no;corrected;corrected;no
+hr_0140_025;nuiendüür, f.;Scheunenthür des Bauernhauses.;nuienduür, f.;Deelentür im Bauernhaus (große Tür unter dem Giebel);;nuiendüür, f.=Scheunenthür des Bauernhauses.;140;a;;no;corrected;corrected;yes
 hr_0140_026;nuifeln;stipitzen, naschen;nuifeln;stipitzen, naschen;32, 51;nuifeln=stipitzen, naschen 32, 51.;140;a;;no;;;no
 hr_0140_027;nuigen;neigen;nuigen;neigen;90;nuigen=neigen 90.;140;a;;no;confirmed;;no
 hr_0140_028;nuich;neu;nuich;neu;68, 80;nuich=neu 68, 80.;140;a;;no;confirmed;;no
@@ -1735,7 +1735,7 @@ hr_0140_052;nüwwe;genau;nüwwe;genau;53;nüwwe=genau 53.;140;b;;no;confirmed;;n
 hr_0140_053;Odde;Otto;Odde;Otto;55;Odde=Otto 55.;140;b;;no;confirmed;;no
 hr_0140_054;odder, f.;Befehl, Nachricht;odder, f.;Befehl, Nachricht;45, 55;odder, f.=Befehl, Nachricht 45, 55.;140;b;;no;confirmed;;no
 hr_0140_055;oelen;wühlen;oelen;wühlen;34, 42, 53, 100;oelen=wühlen 34, 42, 53, 100.;140;b;;no;confirmed;;no
-hr_0140_056;oefen, f.;die Öse;oefen, f.;die Öse;34, 61;oefen, f.=die Öse 34, 61.;140;b;;no;;;no
+hr_0140_056;oeſen, f.;die Öse;oeſen, f.;die Öse;34, 61;oeſen, f.=die Öse 34, 61.;140;b;;no;;;no
 hr_0140_057;oewen;necken, anführen;oewen;necken, anführen;11, 34, 52;oewen=necken, anführen 11, 34, 52.;140;b;;no;confirmed;;no
 hr_0140_058;of, o';ob, oder;of, o';ob, oder;10, 51;of, o'=ob, oder 10, 51.;140;b;o';no;;;no
 hr_0140_059;offern;opfern;offern;opfern;51;offern=opfern 51.;140;b;;no;confirmed;;no
@@ -2018,7 +2018,7 @@ hr_0144_043;riule, f.;die Holper, Scholle;riule, f.;die Holper, Scholle;29;riule
 hr_0144_044;riusich;höckerig.;riusich;höckerig;;riusich=höckerig.;144;b;;no;confirmed;;no
 hr_0144_045;rīwe;aufgänglich, verschwenderisch;rīwe;aufgänglich, verschwenderisch;70;rīwe=aufgänglich, verschwenderisch 70.;144;b;;no;confirmed;;no
 hr_0144_046;roeben, f.;Rübe;roeben, f.;Rübe;34;roeben, f.=Rübe 34.;144;b;;no;confirmed;;no
-hr_0144_047;roeben, „for de roeben gäun“;sterben.;roeben, „for de roeben gäun“;sterben;;roeben, „for de roeben gäun“=sterben.;144;b;;no;confirmed;;no
+hr_0144_047;roeben, „for de roeben gäun“;sterben.;roeben, „for de roeben gäun“;sterben;;roeben, „for de roeben gäun“=sterben.;144;b;„for de roeben gäun“;no;confirmed;;no
 hr_0144_048;roer’n;umrühren;roer’n;umrühren;34;roer’n=umrühren 34.;144;b;;no;;;no
 hr_0144_049;roer’n, f.;Röhre;roer’n, f.;Röhre;76;roer’n, f.=Röhre 76.;144;b;;no;;;no
 hr_0144_050;rogge, -en, m.;1) Roggen, 2) ein Graubrod;rogge, roggen, m.;1) Roggen, 2) ein Graubrod;75;rogge, -en, m.=1) Roggen, 2) ein Graubrod 75.;144;b;;no;;;no
@@ -2645,7 +2645,7 @@ lr_0153_022;trecke, f.;Auszug, Schublade;trecke, f.;Auszug, Schublade (von treck
 lr_0153_023;trecken, stv.;ziehen;trecken, stv.;ziehen;9, 10, 88;trecken, stv.=ziehen 9, 10, 88.;153;a;;no;;;no
 lr_0153_024;triaen, stv.;treten;triaen, stv.;treten;6, 11, 24, 37, 54, 87;triaen, stv.=treten 6, 11, 24, 37, 54, 87.;153;a;;no;;;no
 lr_0153_025;triems, m.;Tremse, blaue Kornblume;triems, m.;Tremse, blaue Kornblume;57, 72;triems, m.=Tremse, blaue Kornblume 57, 72.;153;a;;no;;;no
-lr_0153_026;triefeln, triffeln;kreiseln;triefeln, triffeln;trieseln, trisseln;36, 58, 98;triefeln, triffeln=kreiseln 36, 58, 98.;153;a;triffeln;no;;corrected;no
+lr_0153_026;trieſeln, triſſeln;kreiseln;trieſeln, triſſeln;kreiseln;36, 58, 98;trieſeln, triſſeln=kreiseln 36, 58, 98.;153;a;triſſeln;no;;corrected;no
 lr_0153_027;trihali-trihaleo!;Hirtenruf;trihali-trihaleo!;Hirtenruf;83;trihali-trihaleo!=Hirtenruf 83.;153;a;;no;;;no
 lr_0153_028;troenen, trå̂nen;flehen, mit Bitten quälen;troenen, træ̊̅nen;flehen, mit Bitten quälen;58, 97;troenen, trå̂nen=flehen, mit Bitten quälen 58, 97.;153;a;træ̊̅nen;no;;corrected;no
 lr_0153_029;trop, m.;Trupp, Herde;trop, m.;Trupp, Herde;10;trop, m.=Trupp, Herde 10.;153;a;;no;;;no
@@ -2699,7 +2699,7 @@ hr_0154_004;tuügen;Zeugnis geben;tuügen;Zeugnis geben;31, 97;tuügen=Zeugnis g
 hr_0154_005;tuüch. n.;das Zeug;tuüch. n.;das Zeug;30, 67;tuüch. n.=das Zeug 30, 67.;154;a;;no;confirmed;;no
 hr_0154_006;tuünen;zäunen;tuünen;zäunen;97;tuünen=zäunen 97.;154;a;;no;confirmed;;no
 hr_0154_007;twåi;zwei;twåi;zwei;57;twåi=zwei 57.;154;a;;no;confirmed;;no
-hr_0154_008;twåich;enzwei;twåich;entzwei;69;twåich=enzwei 69.;154;a;;no;confirmed;;no
+hr_0154_008;twåich;enzwei;twåich,;entzwei;69;twåich=enzwei 69.;154;a;;no;confirmed;;yes
 hr_0154_009;twairnt, m.;Zwirn;twairnt, m.;Zwirn;24, 58;twairnt, m.=Zwirn 24, 58.;154;a;;no;confirmed;;no
 hr_0154_010;twas;quer;twas;quer;6, 45, 58;twas=quer 6, 45, 58.;154;a;;no;confirmed;;no
 hr_0154_011;twasbrāke, m.;Querkopf;twasbrāke, m.;Querkopf;;twasbrāke, m.=Querkopf.;154;a;;no;confirmed;;no
@@ -2748,7 +2748,7 @@ hr_0154_053;unſelich;schmutzig, unordentlich;unſelich;schmutzig, unordentlich;
 hr_0154_054;unsachte;ungeschlacht;unsachte;ungeschlacht;67;unsachte=ungeschlacht 67.;154;b;;no;;;no
 hr_0154_055;uolm, üölm, m.;Dampf;uolm, üölm, m.;Dampf;73;uolm, üölm, m.=Dampf 73.;154;b;üölm;no;;;no
 hr_0154_056;üorgel, n.;Orgel;üorgel, n.;Orgel;78;üorgel, n.=Orgel 78.;154;b;;no;confirmed;;no
-hr_0154_057;uorsel, uofel, n.;Abhub, Schutt, Asche, Zunder;uosel, uofel, n.;Abhub, Schutt, Asche, Zunder;39;uorsel, uofel, n.=Abhub, Schutt, Asche, Zunder 39.;154;b;uosel;no;confirmed;corrected;no
+hr_0154_057;uorsel, uoſel, n.;Abhub, Schutt, Asche, Zunder;uosel, uoſel, n.;Abhub, Schutt, Asche, Zunder;39;uorsel, uoſel, n.=Abhub, Schutt, Asche, Zunder 39.;154;b;uosel;no;confirmed;corrected;no
 hr_0154_058;uoren;wühlen (von Schweinen);uoren;wühlen (von Schweinen);97;uoren=wühlen (von Schweinen) 97.;154;b;;no;confirmed;;no
 hr_0154_059;up, uppe, -bbe;auf;up, uppe, ubbe;auf;9, 70;up, uppe, -bbe=auf 9, 70.;154;b;up | uppe;no;confirmed;;no
 hr_0154_060;upbölken;aufstoſsen;upbölken;aufstoßen;;upbölken=aufstoſsen.;154;b;;no;confirmed;;no

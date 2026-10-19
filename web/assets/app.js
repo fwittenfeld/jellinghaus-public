@@ -75,10 +75,17 @@ function searchScore(entry, query) {
 
 function sourceHtml(entry) {
   return entry.sourceParts.map((part, index) => {
-    const separator = index ? ", " : "";
-    if (!part.wbck) return `${separator}<span>${escapeHtml(part.text)}</span>`;
+    const separator = part.separator ?? (index ? ", " : "");
+    if (!part.bold) return `${separator}<span>${escapeHtml(part.text)}</span>`;
     return `${separator}<strong>${escapeHtml(part.text)}</strong>`;
   }).join("");
+}
+
+function targetHtml(entry) {
+  if (!entry.targetParts) return escapeHtml(entry.target || "–");
+  return entry.targetParts.map((part) => part.bold
+    ? `<strong>${escapeHtml(part.text)}</strong>`
+    : escapeHtml(part.text)).join("");
 }
 
 function populateStats() {
@@ -124,7 +131,7 @@ function entryHtml({ entry, match }) {
         <span class="entry-line">
           <span class="entry-source">${sourceHtml(entry)}</span>
           <span class="entry-separator" aria-hidden="true"> – </span>
-          <span class="entry-target">${escapeHtml(entry.target || "–")}</span>
+          <span class="entry-target">${targetHtml(entry)}</span>
         </span>
         ${match.fuzzy ? '<span class="match-note">Ähnlicher Treffer</span>' : ""}
         ${match.semantic ? '<span class="match-note">Thematisch passend</span>' : ""}
@@ -206,7 +213,7 @@ function semanticDetailsHtml(entry) {
   return `<section class="semantic-details" aria-label="Thematische Einordnung">
     ${topics.length ? `<h3>Themen</h3><p class="topic-tags">${topics.map(label => `<span>${escapeHtml(label)}</span>`).join("")}</p>` : ""}
     ${related.length ? `<h3>Thematisch ähnliche Wörter</h3><ul class="related-words">${related.map(item => `<li>
-      <button type="button" data-related-id="${escapeHtml(item.id)}"><span>${sourceHtml(item)} <span class="related-target">– ${escapeHtml(item.target)}</span></span>
+      <button type="button" data-related-id="${escapeHtml(item.id)}"><span>${sourceHtml(item)} <span class="related-target">– ${targetHtml(item)}</span></span>
       <small>${escapeHtml((item.topics || []).map(id => state.meta.topics?.[id]).filter(Boolean).join(" · "))}</small></button>
       ${item.hasAudio ? `<button class="icon-button audio-button" type="button" data-audio-id="${escapeHtml(item.id)}" aria-label="Aussprache von ${escapeHtml(item.source)} abspielen">▶</button>` : ""}
     </li>`).join("")}</ul>` : ""}
@@ -224,7 +231,7 @@ function showDetails(entry) {
     <div class="dialog-body">
       <p class="eyebrow">Wörterbucheintrag · Seite ${escapeHtml(entry.page)}</p>
       <h2 id="dialogTitle">${sourceHtml(entry)}</h2>
-      <p class="dialog-target">${escapeHtml(entry.target || "–")}</p>
+      <p class="dialog-target">${targetHtml(entry)}</p>
       <h3>Schreibweise in der Buchvorlage</h3>
       <dl class="detail-grid">${rows.map(([label, value]) => `<dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd>`).join("")}</dl>
       <a class="text-link" href="${escapeHtml(entry.archiveUrl)}" target="_blank" rel="noopener">Buchseite im Internet Archive öffnen <span aria-hidden="true">↗</span></a>
