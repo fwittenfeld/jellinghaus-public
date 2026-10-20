@@ -355,7 +355,7 @@ lr_0122_006;buürunge, f.;Hebung, Hausrichtung;buürunge, f.;Hebung, Hausrichtun
 lr_0122_007;dåf;taub;dæ̊f;taub;12, 51;dåf=taub 12, 51.;122;a;;no;corrected;corrected;no
 lr_0122_008;dåf, dåw, m.;der Thau;dæ̊f, dæ̊w, m.;der Thau;53;dåf, dåw, m.=der Thau 53.;122;a;dæ̊f;no;confirmed;corrected;no
 lr_0122_009;däftich;gediegen, kräftich;däftich;gediegen, kräftich;51;däftich=gediegen, kräftich 51.;122;a;;no;confirmed;;no
-lr_0122_010;dach, m.;Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute;dach, m.;Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute;13, 63, 72;dach, m.=Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute 13, 63, 72.;122;a;;no;confirmed;;yes
+lr_0122_010;dach, m.;Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute;dach, m.;Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute;13, 63, 72;dach, m.=Tag. „for'n dach kruigen“=„zu Tage fördern“, fan dāge, dāe=heute 13, 63, 72.;122;a;;no;confirmed;;no
 lr_0122_011;dåch;doch;dåch;doch;12, 67;dåch=doch 12, 67.;122;a;;no;confirmed;;no
 lr_0122_012;dächt, m.;Docht;dächt, m.;Docht;11;dächt, m.=Docht 11.;122;a;;no;confirmed;;no
 lr_0122_013;dåchter, -der, f.;Tochter;dåchter, dochder, f.;Tochter;12, 67, 77;dåchter, -der, f.=Tochter 12, 67, 77.;122;a;dåchter;no;confirmed;;no
@@ -1325,7 +1325,7 @@ lr_0135_021;krīgel, kriegel;munter, lebhaft;krīgel, kriegel;munter, lebhaft;15
 lr_0135_022;kricheln, kröchen;hüsteln;kricheln, kröchen;hüsteln;67, 98;kricheln, kröchen=hüsteln 67, 98.;135;a;kricheln;no;confirmed;;no
 lr_0135_023;krijeol, m.;Geschrei;krijeol, m.;Geschrei;68;krijeol, m.=Geschrei 68.;135;a;;no;confirmed;;no
 lr_0135_024;krijeolen;schreien;krijeolen;schreien;44;krijeolen=schreien 44.;135;a;;no;confirmed;;no
-lr_0135_025;krikhoenken, auch trikh., n.;Wasserhuhn;krikhoenken, auch trikhoenken, n.;Wasserhuhn;65;krikhoenken, auch trikh., n.= Wasserhuhn 65.;135;a;;no;confirmed;;yes
+lr_0135_025;krikhoenken, auch trikh., n.;Wasserhuhn;krikhoenken, auch trikhoenken, n.;Wasserhuhn;65;krikhoenken, auch trikh., n.= Wasserhuhn 65.;135;a;;no;confirmed;;no
 lr_0135_026;krimpen, stv.;krimpen;krimpen, stv.;krimpen (Schrumpfen von Textilien);8, 13, 86;krimpen, stv.=krimpen 8, 13, 86.;135;a;;no;corrected;;no
 lr_0135_027;krink, m.;Kreis;krink, m.;Kreis;43, 65, 69;krink, m.=Kreis 43, 65, 69.;135;a;;no;confirmed;;no
 lr_0135_028;krīsken;kreischen.;krīsken;kreischen;;krīsken=kreischen.;135;a;;no;confirmed;;no
@@ -1704,7 +1704,7 @@ hr_0140_021;not, f.;Nuss;not, f.;Nuss;10, 40, 74;not, f.=Nuss 10, 40, 74.;140;a;
 hr_0140_022;nuarf, nuorf, m.;der Rasen;nuarf, nuorf, m.;der Rasen;39, 44;nuarf, nuorf, m.=der Rasen 39, 44.;140;a;nuorf;no;;;no
 hr_0140_023;nüdde, adv.;tüchtig, beträchtlich, sehr;nüdde, adv.;tüchtig, beträchtlich, sehr;13, 80;nüdde, adv.=tüchtig, beträchtlich, sehr 13, 80.;140;a;;no;confirmed;;no
 hr_0140_024;nuffen;leise knurren;nuffen;leise knurren;95;nuffen=leise knurren 95.;140;a;;no;confirmed;;no
-hr_0140_025;nuiendüür, f.;Scheunenthür des Bauernhauses.;nuienduür, f.;Deelentür im Bauernhaus (große Tür unter dem Giebel);;nuiendüür, f.=Scheunenthür des Bauernhauses.;140;a;;no;corrected;corrected;yes
+hr_0140_025;nuiendüür, f.;Scheunenthür des Bauernhauses.;nuienduür, f.;Deelentür im Bauernhaus (große Tür unter dem Giebel);;nuiendüür, f.=Scheunenthür des Bauernhauses.;140;a;;no;corrected;corrected;no
 hr_0140_026;nuifeln;stipitzen, naschen;nuifeln;stipitzen, naschen;32, 51;nuifeln=stipitzen, naschen 32, 51.;140;a;;no;;;no
 hr_0140_027;nuigen;neigen;nuigen;neigen;90;nuigen=neigen 90.;140;a;;no;confirmed;;no
 hr_0140_028;nuich;neu;nuich;neu;68, 80;nuich=neu 68, 80.;140;a;;no;confirmed;;no
@@ -2696,10 +2696,10 @@ hr_0154_001;tüs! interj.;lass! rühr nicht an!;tüs! interj.;lass! rühr nicht 
 hr_0154_002;tüsken, unnertüsken;zwischen;tüsken, unnertüsken;zwischen;53;tüsken, unnertüsken=zwischen 53.;154;a;unnertüsken;no;confirmed;;no
 hr_0154_003;tüssen;beschwichtigen;tüssen;beschwichtigen;;tüssen=beschwichtigen.;154;a;;no;confirmed;;no
 hr_0154_004;tuügen;Zeugnis geben;tuügen;Zeugnis geben;31, 97;tuügen=Zeugnis geben 31, 97.;154;a;;no;confirmed;;no
-hr_0154_005;tuüch. n.;das Zeug;tuüch. n.;das Zeug;30, 67;tuüch. n.=das Zeug 30, 67.;154;a;;no;confirmed;;no
+hr_0154_005;tuüch. n.;das Zeug;tuüch, n.;das Zeug;30, 67;tuüch. n.=das Zeug 30, 67.;154;a;;no;confirmed;;no
 hr_0154_006;tuünen;zäunen;tuünen;zäunen;97;tuünen=zäunen 97.;154;a;;no;confirmed;;no
 hr_0154_007;twåi;zwei;twåi;zwei;57;twåi=zwei 57.;154;a;;no;confirmed;;no
-hr_0154_008;twåich;enzwei;twåich,;entzwei;69;twåich=enzwei 69.;154;a;;no;confirmed;;yes
+hr_0154_008;twåich;enzwei;twåich;entzwei;69;twåich=enzwei 69.;154;a;;no;confirmed;;no
 hr_0154_009;twairnt, m.;Zwirn;twairnt, m.;Zwirn;24, 58;twairnt, m.=Zwirn 24, 58.;154;a;;no;confirmed;;no
 hr_0154_010;twas;quer;twas;quer;6, 45, 58;twas=quer 6, 45, 58.;154;a;;no;confirmed;;no
 hr_0154_011;twasbrāke, m.;Querkopf;twasbrāke, m.;Querkopf;;twasbrāke, m.=Querkopf.;154;a;;no;confirmed;;no

@@ -82,10 +82,7 @@ function sourceHtml(entry) {
 }
 
 function targetHtml(entry) {
-  if (!entry.targetParts) return escapeHtml(entry.target || "–");
-  return entry.targetParts.map((part) => part.bold
-    ? `<strong>${escapeHtml(part.text)}</strong>`
-    : escapeHtml(part.text)).join("");
+  return escapeHtml(entry.target || "–");
 }
 
 function populateStats() {
