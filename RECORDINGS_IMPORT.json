@@ -1,0 +1,93 @@
+{
+  "archive": "Platt-rec-20261025T093623Z-1-001.zip",
+  "archiveSha256": "12f6994d88a57dfbc681172aa48d950c860e30954db4780e1b649d9091cf0555",
+  "duplicatesSkipped": [
+    "lr_0124_057(1).flac",
+    "lr_0124_048(1).flac"
+  ],
+  "unassigned": [
+    {
+      "originalName": "LR87E8~1.FLA",
+      "storedAs": "rec/unassigned/LR87E8~1.flac"
+    }
+  ],
+  "removedDummies": [
+    "lr_0117_003.flac"
+  ],
+  "decodeErrors": [
+    {
+      "file": "rec/hr_0130_043.flac",
+      "error": "[flac @ 000001d920b42c00] invalid sync code\n[flac @ 000001d920b42c00] invalid frame header\n[flac @ 000001d920b42c00] decode_frame() failed\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    },
+    {
+      "file": "rec/hr_0130_048.flac",
+      "error": "[flac @ 0000028d71c2ef40] invalid residual\n[flac @ 0000028d71c2ef40] decode_frame() failed\n[flac @ 0000028d739b1f80] invalid residual\n[flac @ 0000028d739b1f80] decode_frame() failed\n[flac @ 0000028d739aa880] invalid sync code\n[flac @ 0000028d739aa880] invalid frame header\n[flac @ 0000028d739aa880] decode_frame() failed\n[flac @ 0000028d71c20c40] invalid sync code\n[flac @ 0000028d71c20c40] invalid frame header\n[flac @ 0000028d71c20c40] decode_frame() failed\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    },
+    {
+      "file": "rec/hr_0131_036.flac",
+      "error": "[flac @ 000002021075a3c0] invalid residual\n[flac @ 000002021075a3c0] decode_frame() failed\n[flac @ 000002021247f880] invalid sync code\n[flac @ 000002021247f880] invalid frame header\n[flac @ 000002021247f880] decode_frame() failed\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    },
+    {
+      "file": "rec/hr_0140_026.flac",
+      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+    },
+    {
+      "file": "rec/hr_0154_037.flac",
+      "error": "[flac @ 000001ead208af00] invalid sync code\n[flac @ 000001ead208af00] invalid frame header\n[flac @ 000001ead208af00] decode_frame() failed\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    },
+    {
+      "file": "rec/hr_0155_002.flac",
+      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+    },
+    {
+      "file": "rec/hr_0155_025.flac",
+      "error": "[flac @ 0000026a962f4280] invalid sync code\n[flac @ 0000026a962f4280] invalid frame header\n[flac @ 0000026a962f4280] decode_frame() failed\n[flac @ 0000026a962f9780] invalid sync code\n[flac @ 0000026a962f9780] invalid frame header\n[flac @ 0000026a962f9780] decode_frame() failed\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    },
+    {
+      "file": "rec/lr_0117_003.flac",
+      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+    },
+    {
+      "file": "rec/lr_0119_035.flac",
+      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+    },
+    {
+      "file": "rec/lr_0128_031.flac",
+      "error": "[flac @ 00000217ac86f480] invalid sync code\n[flac @ 00000217ac86f480] invalid frame header\n[flac @ 00000217ac86f480] decode_frame() failed\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    },
+    {
+      "file": "rec/lr_0128_032.flac",
+      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+    },
+    {
+      "file": "rec/lr_0142_018.flac",
+      "error": "[flac @ 000002965ce43300] invalid residual\n[flac @ 000002965ce43300] decode_frame() failed\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    },
+    {
+      "file": "rec/lr_0148_046.flac",
+      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+    },
+    {
+      "file": "rec/lr_0152_062.flac",
+      "error": "[flac @ 000001740e5fe580] invalid sync code\n[flac @ 000001740e5fe580] invalid frame header\n[flac @ 000001740e5fe580] decode_frame() failed\n[flac @ 000001740e604540] invalid sync code\n[flac @ 000001740e604540] invalid frame header\n[flac @ 000001740e604540] decode_frame() failed\n[flac @ 000001740e60ba80] invalid sync code\n[flac @ 000001740e60ba80] invalid frame header\n[flac @ 000001740e60ba80] decode_frame() failed\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    },
+    {
+      "file": "rec/lr_0152_063.flac",
+      "error": "[flac @ 00000259f917e2c0] invalid residual\n[flac @ 00000259f917e2c0] decode_frame() failed\n[flac @ 00000259f967a700] invalid sync code\n[flac @ 00000259f967a700] invalid frame header\n[flac @ 00000259f967a700] decode_frame() failed\n[flac @ 00000259f9681500] invalid residual\n[flac @ 00000259f9681500] decode_frame() failed\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Error submitting packet to decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Terminating thread with return code -1094995529 (Invalid data found when processing input)\n[flac @ 00000259f917d800] invalid sync code\n[flac @ 00000259f917d800] invalid frame header\n[flac @ 00000259f917d800] decode_frame() failed"
+    },
+    {
+      "file": "rec/lr_0152_064.flac",
+      "error": "[flac @ 000002a35e001900] invalid sync code\n[flac @ 000002a35e001900] invalid frame header\n[flac @ 000002a35e001900] decode_frame() failed\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    },
+    {
+      "file": "rec/lr_0152_066.flac",
+      "error": "[flac @ 0000010fbbeef740] invalid residual\n[flac @ 0000010fbbeef740] decode_frame() failed\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    },
+    {
+      "file": "rec/lr_0156_022.flac",
+      "error": "[flac @ 00000282a7650540] invalid sync code\n[flac @ 00000282a7650540] invalid frame header\n[flac @ 00000282a7650540] decode_frame() failed\n[flac @ 00000282a764ff40] invalid sync code\n[flac @ 00000282a764ff40] invalid frame header\n[flac @ 00000282a764ff40] decode_frame() failed\n[flac @ 00000282a58f1680] invalid residual\n[flac @ 00000282a58f1680] decode_frame() failed\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+    }
+  ],
+  "assignedRecordings": 2822,
+  "storedBytes": 241855698
+}

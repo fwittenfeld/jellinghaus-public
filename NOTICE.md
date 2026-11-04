@@ -22,16 +22,19 @@ Originalansicht auf das Internet Archive.
 - Fachliche Unterstützung: Dr. Robert Damme
 - Technische Betreuung: Felix Wittenfeld
 
-Die im Wörterbuch fett dargestellten Wallenbrücker Begriffe sind für die
-Vertonung vorgesehen. Vorhandene FLAC-Dateien sind derzeit Test-/Dummydaten,
-keine wissenschaftlich nutzbaren Sprachaufnahmen.
+Die Vorlage ist die alphabetische Wörtersammlung auf den Seiten 116 bis 156
+innerhalb der Grammatik, kein eigenständiges Wörterbuch. Das digitale
+Wallenbrücker Wörterbuch erschließt diesen historischen Wortschatz neu.
 
-Für redaktionelle Daten und Tonaufnahmen ist CC BY 4.0 vorgesehen. Gerhard
-Heinings Zustimmung zur Lizenzierung seiner Beiträge steht noch aus; dies
-ist deshalb für diese Beiträge noch keine erteilte Nutzungserlaubnis.
+Die Aufnahmen stammen von Gerhard Heining. Sie beziehen sich auf die fett
+dargestellten Wallenbrücker Begriffe; der Aufnahmestand ist noch unvollständig.
+
+Die redaktionellen Daten und Tonaufnahmen stehen unter Creative Commons
+Namensnennung 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
 Die gemeinfreien Inhalte der historischen Quelle bleiben frei nutzbar.
 
-Nach der Freigabe lautet die vorgesehene Quellenangabe:
+Die Quellenangabe lautet:
 „Wallenbrücker Wörterbuch – nach Hermann Jellinghaus; Aufarbeitung und
 Tonaufnahmen: Gerhard Heining; https://fwittenfeld.github.io/jellinghaus-public/“.
 Lizenzverweis und Kennzeichnung von Änderungen sind erforderlich.

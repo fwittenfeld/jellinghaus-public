@@ -1,8 +1,10 @@
 # Wallenbrücker Wörterbuch
 
-Eine statische, durchsuchbare Ausgabe des Wörterbuchteils aus Hermann Friedrich
+Historischer Wortschatz, neu erschlossen: eine durchsuchbare und hörbare
+Aufbereitung der alphabetischen Wörtersammlung aus Hermann Friedrich
 Jellinghaus' *Westfälischer Grammatik. Die Laute und Flexionen der
-Ravensbergischen Mundart, mit einem Wörterbuche* (Norden, 1885).
+Ravensbergischen Mundart, mit einem Wörterbuche* (Norden, 1885). Die Vorlage
+ist kein eigenständiges Wörterbuch, sondern Teil einer Grammatik (Seiten 116–156).
 
 Die Einträge wurden von Gerhard Heining aufgearbeitet und eingesprochen. Das
 Projekt wurde fachlich von Dr. Robert Damme unterstützt; die technische
@@ -28,4 +30,24 @@ Das digitalisierte Original ist beim Internet Archive verfügbar:
 
 <https://archive.org/details/westflischegra00jelluoft/page/116/mode/2up>
 
-Weitere Angaben zu Herkunft und Lizenzen stehen in [NOTICE.md](NOTICE.md).
+## Daten, Aufnahmen und Lizenzen
+
+Die Stammdaten als CSV liegen unter `web/downloads/`, die FLAC-Aufnahmen unter
+`web/audio/<Buchseite>/<Eintrags-ID>.flac`. Die Eintrags-ID verbindet Daten und Audio.
+Über **Code → Download ZIP** lässt sich der gesamte Stand herunterladen.
+Für wissenschaftliche Arbeiten bitte den verwendeten Commit angeben.
+
+Eine noch nicht zugeordnete Aufnahme bleibt unter `web/audio/unassigned/`
+erhalten und zählt nicht als vertonter Eintrag. Der [Import-Prüfbericht](RECORDINGS_IMPORT.json)
+dokumentiert die Lieferung vom 25.10.2026, übersprungene bytegleiche Dubletten
+und beim vollständigen Decodieren auffällige Dateien. Auch beschädigte, einer ID
+zugeordnete Aufnahmen bleiben unverändert erhalten und zählen als vorhanden;
+die technische Prüfung bestätigt nicht die inhaltlich richtige Aussprache.
+
+Redaktionelle Daten und Aufnahmen von **Gerhard Heining**: **CC BY 4.0**.
+Eigener Code: **MIT**. Schrift Charis: **SIL OFL 1.1**.
+Die historische Quelle ist gemeinfrei. Automatische Suchanreicherungen gehören
+nicht zum CSV-Stammdatensatz und sind nicht fachlich geprüft.
+
+Siehe [Lizenzübersicht](LICENSE), [Code-Lizenz](LICENSE-CODE.txt)
+und [Quellen und Rechte](NOTICE.md).

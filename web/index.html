@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Das Wallenbrücker Wörterbuch nach Hermann Jellinghaus – durchsuchbar und mit gesprochenen Einträgen.">
+  <meta name="description" content="Historischer Wortschatz aus Jellinghaus’ Westfälischer Grammatik – von Gerhard Heining aufgearbeitet und eingesprochen, online durchsuchbar.">
   <meta name="theme-color" content="#173f3a">
   <title>Wallenbrücker Wörterbuch</title>
   <link rel="stylesheet" href="assets/styles.css">
@@ -29,8 +29,8 @@
       <p class="eyebrow">Plattdeutsch aus Wallenbrück</p>
       <h1>Wörter, die Heimat hörbar machen.</h1>
       <p class="hero-lead">
-        Das historische Wörterbuch von Hermann Jellinghaus – neu erschlossen,
-        gut lesbar und mit eingesprochenen Wallenbrücker Wörtern.
+        Historischer Wortschatz aus Hermann Jellinghaus’ Westfälischer Grammatik –
+        neu erschlossen, gut lesbar und mit eingesprochenen Wallenbrücker Wörtern.
       </p>
       <a class="primary-button" href="#woerterbuch">Im Wörterbuch suchen</a>
     </div>
@@ -82,15 +82,22 @@
     <section class="about-section" id="projekt" aria-labelledby="aboutHeading">
       <div class="about-card source-card">
         <p class="eyebrow">Die historische Quelle</p>
-        <h2 id="aboutHeading">Ein Wörterbuch von 1885 – für heute erschlossen</h2>
+        <h2 id="aboutHeading">Historischer Wortschatz, neu erschlossen</h2>
         <p>
           Grundlage ist Hermann Friedrich Jellinghaus’
           <cite>Westfälische Grammatik. Die Laute und Flexionen der Ravensbergischen Mundart,
           mit einem Wörterbuche</cite>, erschienen 1885 in Norden.
+          Das Buch beschreibt die Laute und Wortformen der Ravensberger Mundart.
+          Unsere Vorlage ist kein eigenständiges Wörterbuch, sondern die darin enthaltene
+          alphabetische Wörtersammlung auf den Seiten 116 bis 156.
         </p>
+        <p>Gerhard Heining hat diese Wörtersammlung aufgearbeitet und die Wallenbrücker Begriffe
+          eingesprochen. Gemeinsam mit der fachlichen Unterstützung von Dr. Robert Damme
+          und der technischen Umsetzung durch Felix Wittenfeld wird daraus ein digitaler Zugang
+          zum historischen Wortschatz: zum Nachschlagen, Anhören und Weiterforschen.</p>
         <p>
           Das digitalisierte Buch kann vollständig beim Internet Archive eingesehen werden.
-          Die Wörterbuchseiten beginnen dort auf Seite 116.
+          Die Wörtersammlung beginnt dort auf Seite 116.
         </p>
         <a id="archiveSourceLink" class="text-link" href="https://archive.org/details/westflischegra00jelluoft/page/116/mode/2up"
            target="_blank" rel="noopener">Original im Internet Archive ansehen <span aria-hidden="true">↗</span></a>
@@ -106,7 +113,8 @@
           <div><dt>Technische Betreuung</dt><dd>Felix Wittenfeld</dd></div>
         </dl>
         <p class="small-note">
-          Eingesprochen sind die fett gesetzten Wallenbrücker Begriffe. Historische und
+          Die Aufnahmen beziehen sich auf die fett gesetzten Wallenbrücker Begriffe.
+          Wo eine Aufnahme vorliegt, kann sie direkt abgespielt werden. Historische und
           vorsichtig regularisierte Schreibweisen werden in den Details eines Eintrags kenntlich gemacht.
         </p>
       </div>
@@ -120,8 +128,8 @@
           Vorhandene Prüfstatus werden unverändert übernommen.</p>
         <p><strong>Ohne KI-Anreicherungen:</strong> Automatische Kategorien, verwandte Wörter
           und zusätzliche moderne Suchformen sind nicht Teil dieses Stammdatensatzes.</p>
-        <a class="text-link research-download" href="downloads/jellinghaus-stammdaten-b2596916a912-64e4a6cf8a4b.csv" download>Stammdatensatz herunterladen (CSV, UTF-8)</a>
-        <p class="small-note">Version b2596916a912-64e4a6cf8a4b · Semikolon als Trennzeichen.
+        <a class="text-link research-download" href="downloads/jellinghaus-stammdaten-d7d378b7a8cc-64e4a6cf8a4b.csv" download>Stammdatensatz herunterladen (CSV, UTF-8)</a>
+        <p class="small-note">Version d7d378b7a8cc-64e4a6cf8a4b · Semikolon als Trennzeichen.
           Der Download wird bei jeder Veröffentlichung neu erzeugt.</p>
         <h3>Daten und Audiodateien auf GitHub</h3>
         <p>Das öffentliche Repository enthält die veröffentlichten Daten und die vorhandenen
@@ -131,8 +139,13 @@
           target="_blank" rel="noopener">Öffentliches Repository mit Audiodateien ansehen ↗</a></p>
         <p>Auf GitHub kann über „Code → Download ZIP“ der gesamte aktuelle Stand heruntergeladen werden.
           Für wissenschaftliche Arbeiten bitte den verwendeten Commit oder Versionsstand festhalten.</p>
-        <p><strong>Aktuell nur Testdaten:</strong> Die vorhandenen FLAC-Dateien sind Dummydaten,
-          keine für Forschung nutzbaren Sprachaufnahmen. Echte Aufnahmen und ihre Lizenzfreigabe stehen noch aus.</p>
+        <p>Die Ausspracheaufnahmen stammen von Gerhard Heining und stehen wie die redaktionellen
+          Daten unter <a href="#lizenz">CC BY 4.0</a>. Der Aufnahmestand ist noch nicht vollständig;
+          die Zahl vorhandener Aufnahmen wird oben automatisch aktualisiert.</p>
+        <p>Einige Dateien der ersten Lieferung weisen technische Fehler auf. Sie bleiben
+          unverändert erhalten und werden als vorhandene Aufnahmen gezählt.
+          Hinweise dazu stehen im <a href="https://github.com/fwittenfeld/jellinghaus-public/blob/main/RECORDINGS_IMPORT.json"
+          target="_blank" rel="noopener">Import-Prüfbericht</a> im Repository.</p>
       </div>
       <div class="about-card">
         <p class="eyebrow">Kontakt</p>
@@ -148,15 +161,12 @@
         <h2 id="licenseHeading">Lizenz und Weiterverwendung</h2>
         <p>Das historische Werk von Hermann Jellinghaus ist gemeinfrei.
           Seine gemeinfreien Inhalte bleiben ohne zusätzliche Einschränkungen nutzbar.</p>
-        <p>Für die im Projekt erstellten redaktionellen Daten und Tonaufnahmen ist die Lizenz
+        <p>Die im Projekt erstellten redaktionellen Daten und Tonaufnahmen stehen unter der Lizenz
           <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">Creative Commons
-          Namensnennung 4.0 International (CC BY 4.0)</a> vorgesehen.
+          Namensnennung 4.0 International (CC BY 4.0)</a>.
           Sie erlaubt insbesondere das Herunterladen, Auswerten, Bearbeiten und Weiterveröffentlichen
           für Forschung und Lehre sowie kommerzielle Nutzung.</p>
-        <p><strong>Freigabe noch ausstehend:</strong> Gerhard Heining muss der Lizenzierung seiner
-          Aufarbeitung und Tonaufnahmen noch zustimmen. Für diese Beiträge ist die genannte Lizenz
-          deshalb bislang ein Vorschlag, keine bereits erteilte Nutzungserlaubnis.</p>
-        <p>Nach der Freigabe sind bei Weiterverwendung das „Wallenbrücker Wörterbuch – nach Hermann Jellinghaus“,
+        <p>Bei Weiterverwendung sind das „Wallenbrücker Wörterbuch – nach Hermann Jellinghaus“,
           Gerhard Heining für Aufarbeitung und Tonaufnahmen sowie die Projektadresse als Quelle zu nennen.
           Die Lizenz ist zu verlinken und vorgenommene Änderungen sind zu kennzeichnen.
           Für wissenschaftliche Zitate empfehlen wir zusätzlich die Angabe des verwendeten Datenstands.</p>
