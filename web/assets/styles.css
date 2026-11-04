@@ -26,6 +26,7 @@
   --line: #d9ded8;
   --white: #fff;
   --shadow: 0 18px 55px rgb(25 48 44 / 12%);
+  --search-panel-height: 200px;
   font-family: "Charis", Cambria, "Times New Roman", serif;
   font-size: 18px;
 }
@@ -86,6 +87,8 @@ main { margin-top: -2.4rem; }
 .stats div + div { border-left: 1px solid var(--line); }
 .stats strong { font-size: clamp(1.65rem, 3vw, 2.35rem); font-weight: 500; line-height: 1; }
 .stats span { margin-top: .55rem; color: var(--muted); font-family: system-ui, sans-serif; font-size: .77rem; }
+#statAudio, .stats .stat-audio-percent { white-space: nowrap; }
+.stats .stat-audio-percent { font-size: 1rem; line-height: 1.2; }
 
 .dictionary-section { padding: clamp(5rem, 10vw, 8rem) 0; }
 .section-heading { max-width: 760px; }
@@ -123,7 +126,8 @@ main { margin-top: -2.4rem; }
 
 .dictionary { border-top: 2px solid var(--green); }
 .letter-group { display: grid; grid-template-columns: 90px 1fr; padding: 2.2rem 0; border-bottom: 1px solid var(--line); }
-.letter-heading { position: sticky; top: 165px; align-self: start; margin: 0; color: var(--green-2); font-size: 2.5rem; font-weight: 500; line-height: 1; }
+.letter-heading { position: sticky; top: calc(var(--search-panel-height) + 1rem); align-self: start; margin: 0; color: var(--green-2); font-size: 2.5rem; font-weight: 500; line-height: 1; }
+.letter-group, .entry, #kontakt, #lizenz { scroll-margin-top: calc(var(--search-panel-height) + 1rem); }
 .entry-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
 .entry {
   display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .75rem; min-height: 60px;
@@ -166,7 +170,6 @@ footer { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem
 footer p { margin: 0; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 1rem; }
 .legal-section { padding-bottom: clamp(3rem, 6vw, 5rem); }
-.legal-section address { font-style: normal; }
 
 .entry-dialog {
   width: min(680px, calc(100% - 1.5rem)); max-height: calc(100vh - 2rem); padding: 0; border: 0;

@@ -88,7 +88,8 @@ function targetHtml(entry) {
 function populateStats() {
   const date = state.meta.updatedAt ? new Date(state.meta.updatedAt) : null;
   elements.statEntries.textContent = Number(state.meta.entryCount).toLocaleString("de-DE");
-  elements.statAudio.textContent = `${Number(state.meta.audioCount).toLocaleString("de-DE")} (${state.meta.audioPercent} %)`;
+  elements.statAudio.textContent = Number(state.meta.audioCount).toLocaleString("de-DE");
+  elements.statAudioPercent.textContent = `${Number(state.meta.audioPercent).toLocaleString("de-DE")} %`;
   elements.statPages.textContent = Number(state.meta.pageCount).toLocaleString("de-DE");
   elements.statUpdated.textContent = date && !Number.isNaN(date.valueOf())
     ? new Intl.DateTimeFormat("de-DE", { month: "long", year: "numeric" }).format(date)
@@ -290,8 +291,24 @@ function bindEvents() {
   elements.entryDialog.addEventListener("close", () => history.replaceState(null, "", `${location.pathname}${location.search}`));
 }
 
+function observeSearchPanel() {
+  const panel = document.querySelector(".search-panel");
+  if (!panel) return;
+  const update = () => document.documentElement.style.setProperty(
+    "--search-panel-height", `${Math.ceil(panel.getBoundingClientRect().height)}px`,
+  );
+  update();
+  if (typeof ResizeObserver !== "undefined") {
+    new ResizeObserver(update).observe(panel);
+  } else {
+    window.addEventListener("resize", update);
+    document.fonts?.ready.then(update);
+  }
+}
+
 async function init() {
-  for (const id of ["search", "clearSearch", "audioOnly", "topicFilter", "resultCount", "alphabet", "dictionary", "loadError", "entryDialog", "dialogContent", "audioPlayer", "statEntries", "statAudio", "statPages", "statUpdated", "archiveSourceLink"]) elements[id] = document.getElementById(id);
+  for (const id of ["search", "clearSearch", "audioOnly", "topicFilter", "resultCount", "alphabet", "dictionary", "loadError", "entryDialog", "dialogContent", "audioPlayer", "statEntries", "statAudio", "statAudioPercent", "statPages", "statUpdated", "archiveSourceLink"]) elements[id] = document.getElementById(id);
+  observeSearchPanel();
   bindEvents();
   try {
     const response = await fetch("data/dictionary.json");

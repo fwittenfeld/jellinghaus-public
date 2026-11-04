@@ -39,7 +39,7 @@
   <main>
     <section class="stats" aria-label="Statistik zum Wörterbuch">
       <div><strong id="statEntries">–</strong><span>Einträge</span></div>
-      <div><strong id="statAudio">–</strong><span>vertont</span></div>
+      <div><strong id="statAudio">–</strong><span id="statAudioPercent" class="stat-audio-percent">–</span><span>vertont</span></div>
       <div><strong id="statPages">–</strong><span>Buchseiten</span></div>
       <div><strong id="statUpdated">–</strong><span>Datenstand</span></div>
     </section>
@@ -128,8 +128,8 @@
           Vorhandene Prüfstatus werden unverändert übernommen.</p>
         <p><strong>Ohne KI-Anreicherungen:</strong> Automatische Kategorien, verwandte Wörter
           und zusätzliche moderne Suchformen sind nicht Teil dieses Stammdatensatzes.</p>
-        <a class="text-link research-download" href="downloads/jellinghaus-stammdaten-d7d378b7a8cc-64e4a6cf8a4b.csv" download>Stammdatensatz herunterladen (CSV, UTF-8)</a>
-        <p class="small-note">Version d7d378b7a8cc-64e4a6cf8a4b · Semikolon als Trennzeichen.
+        <a class="text-link research-download" href="downloads/jellinghaus-stammdaten-a9c8e5785745-64e4a6cf8a4b.csv" download>Stammdatensatz herunterladen (CSV, UTF-8)</a>
+        <p class="small-note">Version a9c8e5785745-64e4a6cf8a4b · Semikolon als Trennzeichen.
           Der Download wird bei jeder Veröffentlichung neu erzeugt.</p>
         <h3>Daten und Audiodateien auf GitHub</h3>
         <p>Das öffentliche Repository enthält die veröffentlichten Daten und die vorhandenen
@@ -147,7 +147,7 @@
           Hinweise dazu stehen im <a href="https://github.com/fwittenfeld/jellinghaus-public/blob/main/RECORDINGS_IMPORT.json"
           target="_blank" rel="noopener">Import-Prüfbericht</a> im Repository.</p>
       </div>
-      <div class="about-card">
+      <div class="about-card" id="kontakt">
         <p class="eyebrow">Kontakt</p>
         <h2>Fragen oder Hinweise?</h2>
         <p>Für Rückfragen zu den Daten, zur Nutzung oder zu möglichen Korrekturen:
@@ -176,33 +176,12 @@
           steht separat unter der SIL Open Font License 1.1. Die Lizenztexte liegen im öffentlichen Repository bei.</p>
       </div>
     </section>
-    <section class="legal-section" id="impressum" aria-labelledby="imprintHeading">
-      <div class="about-card source-card">
-        <p class="eyebrow">Betreiber &amp; Kontakt</p>
-        <h2 id="imprintHeading">Impressum</h2>
-        <p class="notice error"><strong>Entwurf mit Platzhalterdaten:</strong>
-          Name und Anschrift müssen durch die tatsächlichen Betreiberangaben ersetzt werden.
-          Diese Angaben sind noch kein vollständiges, gültiges Impressum.</p>
-        <h3>Betreiber dieser Website</h3>
-        <address>
-          Max Mustermann<br>
-          Musterstraße 12<br>
-          12345 Musterstadt<br>
-          Deutschland
-        </address>
-        <h3>Kontakt</h3>
-        <p>E-Mail: <a href="mailto:plattdeutsch@wittenfeld.info">plattdeutsch@wittenfeld.info</a></p>
-        <p>Ein privat betriebenes, nichtkommerzielles Wörterbuchprojekt.</p>
-        <p>Informationen zur historischen Quelle, zur Aufarbeitung, zu den Aufnahmen
-          und zur technischen Betreuung stehen unter <a href="#projekt">Über das Projekt</a>.</p>
-      </div>
-    </section>
   </main>
 
   <footer>
     <p>Ein digitales Wörterbuch für Wallenbrück und die Ravensberger Region.</p>
     <nav class="footer-links" aria-label="Fußnavigation">
-      <a href="#impressum">Impressum</a>
+      <a href="#kontakt">Kontakt</a>
       <a href="#lizenz">Lizenz &amp; Weiterverwendung</a>
       <a href="#oben">Nach oben ↑</a>
     </nav>
