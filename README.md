@@ -40,8 +40,9 @@ Für wissenschaftliche Arbeiten bitte den verwendeten Commit angeben.
 Eine noch nicht zugeordnete Aufnahme bleibt unter `web/audio/unassigned/`
 erhalten und zählt nicht als vertonter Eintrag. Der [Import-Prüfbericht](RECORDINGS_IMPORT.json)
 dokumentiert die Lieferung vom 25.10.2026, übersprungene bytegleiche Dubletten
-und beim vollständigen Decodieren auffällige Dateien. Auch beschädigte, einer ID
-zugeordnete Aufnahmen bleiben unverändert erhalten und zählen als vorhanden;
+und beim vollständigen Decodieren auffällige Dateien. Defekte Aufnahmen werden
+im Quellprojekt separat archiviert, nicht als Audiodateien veröffentlicht und
+weder zur Wiedergabe angeboten noch in der Audio-Statistik mitgezählt;
 die technische Prüfung bestätigt nicht die inhaltlich richtige Aussprache.
 
 Redaktionelle Daten und Aufnahmen von **Gerhard Heining**: **CC BY 4.0**.

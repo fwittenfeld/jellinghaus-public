@@ -76,6 +76,7 @@
       <div id="loadError" class="notice error" hidden>
         Das Wörterbuch konnte nicht geladen werden. Bitte versuche es später noch einmal.
       </div>
+      <p id="audioStatus" class="notice error" role="status" aria-live="polite" hidden></p>
       <div id="dictionary" class="dictionary" aria-live="polite"></div>
     </section>
 
@@ -128,8 +129,8 @@
           Vorhandene Prüfstatus werden unverändert übernommen.</p>
         <p><strong>Ohne KI-Anreicherungen:</strong> Automatische Kategorien, verwandte Wörter
           und zusätzliche moderne Suchformen sind nicht Teil dieses Stammdatensatzes.</p>
-        <a class="text-link research-download" href="downloads/jellinghaus-stammdaten-a9c8e5785745-64e4a6cf8a4b.csv" download>Stammdatensatz herunterladen (CSV, UTF-8)</a>
-        <p class="small-note">Version a9c8e5785745-64e4a6cf8a4b · Semikolon als Trennzeichen.
+        <a class="text-link research-download" href="downloads/jellinghaus-stammdaten-e1d8f51e462b-f830454f5a95.csv" download>Stammdatensatz herunterladen (CSV, UTF-8)</a>
+        <p class="small-note">Version e1d8f51e462b-f830454f5a95 · Semikolon als Trennzeichen.
           Der Download wird bei jeder Veröffentlichung neu erzeugt.</p>
         <h3>Daten und Audiodateien auf GitHub</h3>
         <p>Das öffentliche Repository enthält die veröffentlichten Daten und die vorhandenen
@@ -142,8 +143,8 @@
         <p>Die Ausspracheaufnahmen stammen von Gerhard Heining und stehen wie die redaktionellen
           Daten unter <a href="#lizenz">CC BY 4.0</a>. Der Aufnahmestand ist noch nicht vollständig;
           die Zahl vorhandener Aufnahmen wird oben automatisch aktualisiert.</p>
-        <p>Einige Dateien der ersten Lieferung weisen technische Fehler auf. Sie bleiben
-          unverändert erhalten und werden als vorhandene Aufnahmen gezählt.
+        <p>Technisch defekte Aufnahmen werden nicht zur Wiedergabe angeboten und
+          nicht in der Audio-Statistik mitgezählt. Die Originaldateien bleiben separat archiviert.
           Hinweise dazu stehen im <a href="https://github.com/fwittenfeld/jellinghaus-public/blob/main/RECORDINGS_IMPORT.json"
           target="_blank" rel="noopener">Import-Prüfbericht</a> im Repository.</p>
       </div>

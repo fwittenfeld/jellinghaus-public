@@ -162,6 +162,8 @@ function renderDictionary() {
 
 function playEntry(entry, button) {
   const player = elements.audioPlayer;
+  const request = state.audioRequest = (state.audioRequest || 0) + 1;
+  if (elements.audioStatus) elements.audioStatus.hidden = true;
   if (state.currentAudioButton) state.currentAudioButton.classList.remove("playing");
   if (player.dataset.entryId === entry.id && !player.paused) {
     player.pause();
@@ -174,11 +176,22 @@ function playEntry(entry, button) {
   player.dataset.entryId = entry.id;
   state.currentAudioButton = button;
   button?.classList.add("playing");
-  player.play().catch(() => {
-    button?.classList.remove("playing");
-    state.currentAudioButton = null;
-    window.alert("Diese Aufnahme ist derzeit nicht abspielbar.");
+  player.play().catch((error) => {
+    if (request !== state.audioRequest || error.name === "AbortError") return;
+    reportAudioError("Diese Aufnahme ist derzeit nicht abspielbar.");
   });
+}
+
+function reportAudioError(message) {
+  state.audioRequest = (state.audioRequest || 0) + 1;
+  elements.audioPlayer.pause();
+  elements.audioPlayer.dataset.entryId = "";
+  state.currentAudioButton?.classList.remove("playing");
+  state.currentAudioButton = null;
+  if (elements.audioStatus) {
+    elements.audioStatus.textContent = message;
+    elements.audioStatus.hidden = false;
+  }
 }
 
 function relatedEntries(entry, limit = 5) {
@@ -266,8 +279,20 @@ function bindEvents() {
     }
   });
   elements.audioPlayer.addEventListener("ended", () => {
+    if (elements.audioPlayer.duration === 0) {
+      reportAudioError("Diese Aufnahme enthält keinen abspielbaren Ton.");
+      return;
+    }
     state.currentAudioButton?.classList.remove("playing");
     state.currentAudioButton = null;
+  });
+  elements.audioPlayer.addEventListener("loadedmetadata", () => {
+    if (elements.audioPlayer.duration === 0) reportAudioError("Diese Aufnahme enthält keinen abspielbaren Ton.");
+  });
+  elements.audioPlayer.addEventListener("error", () => {
+    if (elements.audioPlayer.error && elements.audioPlayer.dataset.entryId) {
+      reportAudioError("Die Aufnahme konnte nicht vollständig abgespielt werden. Bitte versuche es erneut oder melde uns den Eintrag.");
+    }
   });
   elements.dialogContent.addEventListener("click", (event) => {
     const audioButton = event.target.closest("[data-audio-id]");
@@ -307,7 +332,7 @@ function observeSearchPanel() {
 }
 
 async function init() {
-  for (const id of ["search", "clearSearch", "audioOnly", "topicFilter", "resultCount", "alphabet", "dictionary", "loadError", "entryDialog", "dialogContent", "audioPlayer", "statEntries", "statAudio", "statAudioPercent", "statPages", "statUpdated", "archiveSourceLink"]) elements[id] = document.getElementById(id);
+  for (const id of ["search", "clearSearch", "audioOnly", "topicFilter", "resultCount", "alphabet", "dictionary", "loadError", "entryDialog", "dialogContent", "audioPlayer", "audioStatus", "statEntries", "statAudio", "statAudioPercent", "statPages", "statUpdated", "archiveSourceLink"]) elements[id] = document.getElementById(id);
   observeSearchPanel();
   bindEvents();
   try {

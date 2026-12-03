@@ -12,82 +12,820 @@
     }
   ],
   "removedDummies": [
+    "lr_0117_003.flac",
     "lr_0117_003.flac"
   ],
   "decodeErrors": [
     {
-      "file": "rec/hr_0130_043.flac",
-      "error": "[flac @ 000001d920b42c00] invalid sync code\n[flac @ 000001d920b42c00] invalid frame header\n[flac @ 000001d920b42c00] decode_frame() failed\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+      "file": "rec/broken/hr_0130_043.flac",
+      "error": "[flac @ 000001d920b42c00] invalid sync code\n[flac @ 000001d920b42c00] invalid frame header\n[flac @ 000001d920b42c00] decode_frame() failed\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000001d920a5d540] [dec:flac @ 000001d920a5fd80] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/hr_0130_043.flac",
+      "quarantined": true,
+      "sha256": "f2e56a19220adb080cac7b3cdaf88c0df42ab00826e8918763baa403ecc730c3"
     },
     {
-      "file": "rec/hr_0130_048.flac",
-      "error": "[flac @ 0000028d71c2ef40] invalid residual\n[flac @ 0000028d71c2ef40] decode_frame() failed\n[flac @ 0000028d739b1f80] invalid residual\n[flac @ 0000028d739b1f80] decode_frame() failed\n[flac @ 0000028d739aa880] invalid sync code\n[flac @ 0000028d739aa880] invalid frame header\n[flac @ 0000028d739aa880] decode_frame() failed\n[flac @ 0000028d71c20c40] invalid sync code\n[flac @ 0000028d71c20c40] invalid frame header\n[flac @ 0000028d71c20c40] decode_frame() failed\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+      "file": "rec/broken/hr_0130_048.flac",
+      "error": "[flac @ 0000028d71c2ef40] invalid residual\n[flac @ 0000028d71c2ef40] decode_frame() failed\n[flac @ 0000028d739b1f80] invalid residual\n[flac @ 0000028d739b1f80] decode_frame() failed\n[flac @ 0000028d739aa880] invalid sync code\n[flac @ 0000028d739aa880] invalid frame header\n[flac @ 0000028d739aa880] decode_frame() failed\n[flac @ 0000028d71c20c40] invalid sync code\n[flac @ 0000028d71c20c40] invalid frame header\n[flac @ 0000028d71c20c40] decode_frame() failed\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000028d71bdde80] [dec:flac @ 0000028d71c1d580] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/hr_0130_048.flac",
+      "quarantined": true,
+      "sha256": "82e851da3e486f6017715d1f99199eb67474153fad7f37966d8fa419925678b5"
     },
     {
-      "file": "rec/hr_0131_036.flac",
-      "error": "[flac @ 000002021075a3c0] invalid residual\n[flac @ 000002021075a3c0] decode_frame() failed\n[flac @ 000002021247f880] invalid sync code\n[flac @ 000002021247f880] invalid frame header\n[flac @ 000002021247f880] decode_frame() failed\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+      "file": "rec/broken/hr_0131_036.flac",
+      "error": "[flac @ 000002021075a3c0] invalid residual\n[flac @ 000002021075a3c0] decode_frame() failed\n[flac @ 000002021247f880] invalid sync code\n[flac @ 000002021247f880] invalid frame header\n[flac @ 000002021247f880] decode_frame() failed\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000020210684e40] [dec:flac @ 000002021073f2c0] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/hr_0131_036.flac",
+      "quarantined": true,
+      "sha256": "8184bba1ea305d720d9bf033e11dbf69f2ad39fd448832cc3ce4d1d65d44b9ae"
     },
     {
-      "file": "rec/hr_0140_026.flac",
-      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+      "file": "rec/broken/hr_0154_037.flac",
+      "error": "[flac @ 000001ead208af00] invalid sync code\n[flac @ 000001ead208af00] invalid frame header\n[flac @ 000001ead208af00] decode_frame() failed\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/hr_0154_037.flac",
+      "quarantined": true,
+      "sha256": "1f752009d265b59e6d0e3b192c8faee3efd26aed54702029d0a316794821ac7e"
     },
     {
-      "file": "rec/hr_0154_037.flac",
-      "error": "[flac @ 000001ead208af00] invalid sync code\n[flac @ 000001ead208af00] invalid frame header\n[flac @ 000001ead208af00] decode_frame() failed\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000001ead02d2e80] [dec:flac @ 000001ead039a540] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+      "file": "rec/broken/hr_0155_002.flac",
+      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)",
+      "originalFile": "rec/hr_0155_002.flac",
+      "quarantined": true,
+      "sha256": "bf8690351868215af82f54476376fff0200267cb08f17019879849c43e32de70"
     },
     {
-      "file": "rec/hr_0155_002.flac",
-      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+      "file": "rec/broken/hr_0155_025.flac",
+      "error": "[flac @ 0000026a962f4280] invalid sync code\n[flac @ 0000026a962f4280] invalid frame header\n[flac @ 0000026a962f4280] decode_frame() failed\n[flac @ 0000026a962f9780] invalid sync code\n[flac @ 0000026a962f9780] invalid frame header\n[flac @ 0000026a962f9780] decode_frame() failed\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/hr_0155_025.flac",
+      "quarantined": true,
+      "sha256": "812167a4637b8c47e79a27ea772d1244c14d7b84e3013b730d249c9d232047d7"
     },
     {
-      "file": "rec/hr_0155_025.flac",
-      "error": "[flac @ 0000026a962f4280] invalid sync code\n[flac @ 0000026a962f4280] invalid frame header\n[flac @ 0000026a962f4280] decode_frame() failed\n[flac @ 0000026a962f9780] invalid sync code\n[flac @ 0000026a962f9780] invalid frame header\n[flac @ 0000026a962f9780] decode_frame() failed\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000026a95d93a80] [dec:flac @ 0000026a95e5c880] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+      "file": "rec/broken/lr_0119_035.flac",
+      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)",
+      "originalFile": "rec/lr_0119_035.flac",
+      "quarantined": true,
+      "sha256": "bf8690351868215af82f54476376fff0200267cb08f17019879849c43e32de70"
     },
     {
-      "file": "rec/lr_0117_003.flac",
-      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+      "file": "rec/broken/lr_0128_031.flac",
+      "error": "[flac @ 00000217ac86f480] invalid sync code\n[flac @ 00000217ac86f480] invalid frame header\n[flac @ 00000217ac86f480] decode_frame() failed\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/lr_0128_031.flac",
+      "quarantined": true,
+      "sha256": "4cb44c0fda8befccc06bbcf1a3c441f29266ede28cf29d30a04f9c024398bfea"
     },
     {
-      "file": "rec/lr_0119_035.flac",
-      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+      "file": "rec/broken/lr_0128_032.flac",
+      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)",
+      "originalFile": "rec/lr_0128_032.flac",
+      "quarantined": true,
+      "sha256": "5111299f26bd00d07bd4478429b0ece615ef92dd38d9cbfd00b946b1a01d00da"
     },
     {
-      "file": "rec/lr_0128_031.flac",
-      "error": "[flac @ 00000217ac86f480] invalid sync code\n[flac @ 00000217ac86f480] invalid frame header\n[flac @ 00000217ac86f480] decode_frame() failed\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 00000217ac7a1f00] [dec:flac @ 00000217ac85cec0] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+      "file": "rec/broken/lr_0142_018.flac",
+      "error": "[flac @ 000002965ce43300] invalid residual\n[flac @ 000002965ce43300] decode_frame() failed\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/lr_0142_018.flac",
+      "quarantined": true,
+      "sha256": "2303ae61b2637b2bf6f17c3e8258f3a39aee837f5a08f3813c92fb59fb2419de"
     },
     {
-      "file": "rec/lr_0128_032.flac",
-      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+      "file": "rec/broken/lr_0148_046.flac",
+      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)",
+      "originalFile": "rec/lr_0148_046.flac",
+      "quarantined": true,
+      "sha256": "0f3c779789708148c10b7a6115d6825e1726d9f9379820d15de99cbb4d28a439"
     },
     {
-      "file": "rec/lr_0142_018.flac",
-      "error": "[flac @ 000002965ce43300] invalid residual\n[flac @ 000002965ce43300] decode_frame() failed\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000002965cd63540] [dec:flac @ 000002965ce2d9c0] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+      "file": "rec/broken/lr_0152_062.flac",
+      "error": "[flac @ 000001740e5fe580] invalid sync code\n[flac @ 000001740e5fe580] invalid frame header\n[flac @ 000001740e5fe580] decode_frame() failed\n[flac @ 000001740e604540] invalid sync code\n[flac @ 000001740e604540] invalid frame header\n[flac @ 000001740e604540] decode_frame() failed\n[flac @ 000001740e60ba80] invalid sync code\n[flac @ 000001740e60ba80] invalid frame header\n[flac @ 000001740e60ba80] decode_frame() failed\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/lr_0152_062.flac",
+      "quarantined": true,
+      "sha256": "80026ba8c18c8ba971237695e9dbf6bc19fe8d954eac30665d7c458567fdb1ee"
     },
     {
-      "file": "rec/lr_0148_046.flac",
-      "error": "Missing FLAC signature or empty/metadata-only recording (<=114 bytes)"
+      "file": "rec/broken/lr_0152_063.flac",
+      "error": "[flac @ 00000259f917e2c0] invalid residual\n[flac @ 00000259f917e2c0] decode_frame() failed\n[flac @ 00000259f967a700] invalid sync code\n[flac @ 00000259f967a700] invalid frame header\n[flac @ 00000259f967a700] decode_frame() failed\n[flac @ 00000259f9681500] invalid residual\n[flac @ 00000259f9681500] decode_frame() failed\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Error submitting packet to decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Terminating thread with return code -1094995529 (Invalid data found when processing input)\n[flac @ 00000259f917d800] invalid sync code\n[flac @ 00000259f917d800] invalid frame header\n[flac @ 00000259f917d800] decode_frame() failed",
+      "originalFile": "rec/lr_0152_063.flac",
+      "quarantined": true,
+      "sha256": "d24a5a63c52eba8861f4b897b9e5e44409fa40476a492204a0f6521831cf2430"
     },
     {
-      "file": "rec/lr_0152_062.flac",
-      "error": "[flac @ 000001740e5fe580] invalid sync code\n[flac @ 000001740e5fe580] invalid frame header\n[flac @ 000001740e5fe580] decode_frame() failed\n[flac @ 000001740e604540] invalid sync code\n[flac @ 000001740e604540] invalid frame header\n[flac @ 000001740e604540] decode_frame() failed\n[flac @ 000001740e60ba80] invalid sync code\n[flac @ 000001740e60ba80] invalid frame header\n[flac @ 000001740e60ba80] decode_frame() failed\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000001740e3db340] [dec:flac @ 000001740e41bc80] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+      "file": "rec/broken/lr_0152_064.flac",
+      "error": "[flac @ 000002a35e001900] invalid sync code\n[flac @ 000002a35e001900] invalid frame header\n[flac @ 000002a35e001900] decode_frame() failed\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/lr_0152_064.flac",
+      "quarantined": true,
+      "sha256": "990c0954712c690bd3956b4a75d094064b95248077de0709e9c870652292cc4c"
     },
     {
-      "file": "rec/lr_0152_063.flac",
-      "error": "[flac @ 00000259f917e2c0] invalid residual\n[flac @ 00000259f917e2c0] decode_frame() failed\n[flac @ 00000259f967a700] invalid sync code\n[flac @ 00000259f967a700] invalid frame header\n[flac @ 00000259f967a700] decode_frame() failed\n[flac @ 00000259f9681500] invalid residual\n[flac @ 00000259f9681500] decode_frame() failed\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Error submitting packet to decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 00000259f90b4180] [dec:flac @ 00000259f9189b80] Terminating thread with return code -1094995529 (Invalid data found when processing input)\n[flac @ 00000259f917d800] invalid sync code\n[flac @ 00000259f917d800] invalid frame header\n[flac @ 00000259f917d800] decode_frame() failed"
+      "file": "rec/broken/lr_0152_066.flac",
+      "error": "[flac @ 0000010fbbeef740] invalid residual\n[flac @ 0000010fbbeef740] decode_frame() failed\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/lr_0152_066.flac",
+      "quarantined": true,
+      "sha256": "e8c6636bc1e35bae925282f83650469533f45410accd420301deeb12766c4629"
     },
     {
-      "file": "rec/lr_0152_064.flac",
-      "error": "[flac @ 000002a35e001900] invalid sync code\n[flac @ 000002a35e001900] invalid frame header\n[flac @ 000002a35e001900] decode_frame() failed\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 000002a35df34180] [dec:flac @ 000002a35df43280] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
-    },
-    {
-      "file": "rec/lr_0152_066.flac",
-      "error": "[flac @ 0000010fbbeef740] invalid residual\n[flac @ 0000010fbbeef740] decode_frame() failed\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 0000010fbbe21600] [dec:flac @ 0000010fbbeee3c0] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
-    },
-    {
-      "file": "rec/lr_0156_022.flac",
-      "error": "[flac @ 00000282a7650540] invalid sync code\n[flac @ 00000282a7650540] invalid frame header\n[flac @ 00000282a7650540] decode_frame() failed\n[flac @ 00000282a764ff40] invalid sync code\n[flac @ 00000282a764ff40] invalid frame header\n[flac @ 00000282a764ff40] decode_frame() failed\n[flac @ 00000282a58f1680] invalid residual\n[flac @ 00000282a58f1680] decode_frame() failed\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Terminating thread with return code -1094995529 (Invalid data found when processing input)"
+      "file": "rec/broken/lr_0156_022.flac",
+      "error": "[flac @ 00000282a7650540] invalid sync code\n[flac @ 00000282a7650540] invalid frame header\n[flac @ 00000282a7650540] decode_frame() failed\n[flac @ 00000282a764ff40] invalid sync code\n[flac @ 00000282a764ff40] invalid frame header\n[flac @ 00000282a764ff40] decode_frame() failed\n[flac @ 00000282a58f1680] invalid residual\n[flac @ 00000282a58f1680] decode_frame() failed\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Decoding error: Invalid data found when processing input\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Error processing packet in decoder: Invalid data found when processing input\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Task finished with error code: -1094995529 (Invalid data found when processing input)\n[aist#0:0/flac @ 00000282a581e480] [dec:flac @ 00000282a58e1e80] Terminating thread with return code -1094995529 (Invalid data found when processing input)",
+      "originalFile": "rec/lr_0156_022.flac",
+      "quarantined": true,
+      "sha256": "822e35f730de4110c6444481fb86f63e3ad8931d3e6a556dd796b3df9e4a9056"
     }
   ],
-  "assignedRecordings": 2822,
-  "storedBytes": 241855698
+  "assignedRecordings": 2813,
+  "storedBytes": 244365708,
+  "deliveries": [
+    {
+      "source": "Platt-rec_II",
+      "importedAt": "2026-11-27T21:26:34.412973+00:00",
+      "files": [
+        {
+          "file": "rec/hr_0130_015.flac",
+          "status": "replaced",
+          "sha256": "7a21c3d5e8cbc9664728e610c50562a9f3fded2b7e23ac42a3d1010402a0a53f",
+          "previousSha256": "f1f2c2d3605887543e39ddb8cd5a006fdaa38a26a2ecf386faf9d542f1c27b04"
+        },
+        {
+          "file": "rec/hr_0130_032.flac",
+          "status": "replaced",
+          "sha256": "2141f4be34dac9126ba451685cc6af9d52a31534327251b0278bcb189ef09699",
+          "previousSha256": "7f792d4ff21f8b74115cb86d2ad99ee155b4a1381b0481598250cc89c584b5a7"
+        },
+        {
+          "file": "rec/hr_0130_038.flac",
+          "status": "replaced",
+          "sha256": "10f5b3d78ed8e5f912c813010e8af37a7ab8f135ea8546d125d8a3f40ae7dd49",
+          "previousSha256": "44bebfedfaa38b01fbec5fd5d127ed17ec2e1f61d513958dee213f407f4c0b10"
+        },
+        {
+          "file": "rec/hr_0131_041.flac",
+          "status": "replaced",
+          "sha256": "63a307149657d1dabe4ff0e4b103b3fe6fab3852a68e08382212cdb0be93560c",
+          "previousSha256": "720db02d4fac2f06df855a5ff26e392eba46a5e86d2b0671b53d8f0dc9568886"
+        },
+        {
+          "file": "rec/hr_0131_074.flac",
+          "status": "replaced",
+          "sha256": "da598e05c5293a2a9678987e55cd1f4f641fc5ab84c140dd7b95d7aba75f1368",
+          "previousSha256": "05818f0daad7986c046004350083e852d35f618246d70abd72eacd9f0566868a"
+        },
+        {
+          "file": "rec/hr_0132_024.flac",
+          "status": "replaced",
+          "sha256": "77df349c30bdc23b0b2361843dfacc89e487bae5b25073e4b944b21bc493f8ae",
+          "previousSha256": "49154c7d76c6bc9df60f93d7d13236bcaf975735cb1ecfb353fd2fac0e9681e5"
+        },
+        {
+          "file": "rec/hr_0132_027.flac",
+          "status": "replaced",
+          "sha256": "44df5a0e46fa72a783ac82577796a028d7bc2248b2da8444700567ec97b3b6ab",
+          "previousSha256": "e123c474bd62cc14b1b7a2bca823bad39215aabb07eea7cb64dcd24862ed9870"
+        },
+        {
+          "file": "rec/hr_0132_031.flac",
+          "status": "replaced",
+          "sha256": "3fe2ee9f29fe19d3c9b46542e0da625f279feb166d0a06a2611835da837697b9",
+          "previousSha256": "68af87ea1fcdb93f40ec38f1a19933e869e191ae3b5fdfb8f60a4aa26ba282ff"
+        },
+        {
+          "file": "rec/hr_0132_032.flac",
+          "status": "replaced",
+          "sha256": "5a06f5c58ebbce1337f369542b0c742fce2c7a8bbafe4c9fccd1560c9b525db9",
+          "previousSha256": "1d41ca38ebe5b15154bd151b8c3e782e5641089b3f782635f3e280ad56099bdd"
+        },
+        {
+          "file": "rec/hr_0132_043.flac",
+          "status": "replaced",
+          "sha256": "7aa87ae990c10fec8f37b7abb20d7eada9d5bec8b62935943c859a9242bc87ed",
+          "previousSha256": "a8ff13a9480b87d7847162529c32da62e9802d0746ce282a5b8a5799e92315c6"
+        },
+        {
+          "file": "rec/hr_0132_061.flac",
+          "status": "replaced",
+          "sha256": "1f0b822f85918e4028c29e8bd2981a4de979cc5c34758b5a10954ee621c77063",
+          "previousSha256": "f40b9fe8d9eeacc0968da6a04c2841f847dd1310f99fb15a9df61b8e9b319415"
+        },
+        {
+          "file": "rec/hr_0132_078.flac",
+          "status": "replaced",
+          "sha256": "e853dd68ee02bc63fa95984fac0e4e80e31a0741d91bd0cab5d5de7ceabe1a3d",
+          "previousSha256": "2ac4b644b51c75a2ff1eeeb0c48ab3a5e595de7a99a1548beb77accf66ed93b8"
+        },
+        {
+          "file": "rec/hr_0133_007.flac",
+          "status": "replaced",
+          "sha256": "8f83ad2a368753960888749b1db1efa1f348b077e2a65e817af698a021688d20",
+          "previousSha256": "ff63990b402fe040cd638d27289088bee72be7a8ab5bcdc4112671425f3ac271"
+        },
+        {
+          "file": "rec/hr_0133_035.flac",
+          "status": "replaced",
+          "sha256": "8ead88f131392ecf4ee914d8d9527d61b42ab770b5738fe215eb9c129e46a7d8",
+          "previousSha256": "40c2a5356c751b89a36bb98443c3ff26ef41c5461534b467348c48e13bdb44b6"
+        },
+        {
+          "file": "rec/hr_0133_038.flac",
+          "status": "replaced",
+          "sha256": "d19dbcbba524e7b41b7eecaacfbc2739d263137c56eb218fb6dda646e289e54a",
+          "previousSha256": "fd5a60eeccd78eb32fec424863e6a30dccfdc49bc3e4f0d17259dd5b0c37a1c6"
+        },
+        {
+          "file": "rec/hr_0133_053.flac",
+          "status": "replaced",
+          "sha256": "9c0614340fe07295ccba121d390b60cb129f60e044aa4bbd956a51697b2b485d",
+          "previousSha256": "47f2f94d4117d5d1b4125aa3896191a4f02e186681f2a97545cf553680a2552e"
+        },
+        {
+          "file": "rec/hr_0133_055.flac",
+          "status": "replaced",
+          "sha256": "7979769bf96573835c610965ff225cf174b12ac090afb3fd4033d3d18d88a634",
+          "previousSha256": "4b92ce59a3ab4b597cdff1ec31abfbf8fefcd7a0927b85e6cec9d1800685bcb6"
+        },
+        {
+          "file": "rec/hr_0136_009.flac",
+          "status": "replaced",
+          "sha256": "edd1fb18ade5fac3c23369e16a88dc23de6780126e6213438d2140f0b6df3361",
+          "previousSha256": "35aeeb22bffdf0143258259ba53aa07d38986d46c2379595ba50857235b673f8"
+        },
+        {
+          "file": "rec/hr_0136_042.flac",
+          "status": "replaced",
+          "sha256": "56275054948947ec9389bba861a12134e10c12f6f00c7c55771e81296e943283",
+          "previousSha256": "1f7596e9eede3aa23587b0fe17411d7a220a478d214602efc903db19860c8b42"
+        },
+        {
+          "file": "rec/hr_0137_053.flac",
+          "status": "replaced",
+          "sha256": "3333f9a76541fd4d26016202063d7a77e433e2c7599715ff20e62243213d31cc",
+          "previousSha256": "b130f6ce6134ae9f3d95edd7e0571d7c932ee7f3e3cd984212ea717304c50e05"
+        },
+        {
+          "file": "rec/hr_0140_007.flac",
+          "status": "replaced",
+          "sha256": "2101f20a1ec81b1f4892453c46b43fe30c8f7b6e1ebfb115f026c6c7d7035f17",
+          "previousSha256": "8ae8c6b276057938284dd04756ac83dc36ee378101820633d41454fdf056a70f"
+        },
+        {
+          "file": "rec/hr_0140_009.flac",
+          "status": "replaced",
+          "sha256": "1168daefc97e5674f0f55e578ad3b41108db96d1a0a1bfba9712185691f85f09",
+          "previousSha256": "998682b7502e66f4093a4adebdfc2a52cd65dd7e5483944c402d2e1c6f1a73d3"
+        },
+        {
+          "file": "rec/hr_0140_010.flac",
+          "status": "replaced",
+          "sha256": "9db6dd93085cf46879fb81f3a94b61658f9bed68fbd7274abc0c25c9b1195a96",
+          "previousSha256": "683040265a3469393a467962f007f52889a22b0db594bd2e0cadc1c41afffa24"
+        },
+        {
+          "file": "rec/hr_0140_015.flac",
+          "status": "replaced",
+          "sha256": "b6380bb686823da2532aab11094afb890d93b48076a671dbd81c9d6814afb416",
+          "previousSha256": "385bcb5c13a7912f5076f4315387ad9070d371d50fdbdfc8083a2be23cebdd25"
+        },
+        {
+          "file": "rec/hr_0140_026.flac",
+          "status": "replaced",
+          "sha256": "5eb5a6db5b96f1e4992e07c6ac42d39edd1328dd3c17426ca8c4de08b297f59f",
+          "previousSha256": "bf8690351868215af82f54476376fff0200267cb08f17019879849c43e32de70"
+        },
+        {
+          "file": "rec/hr_0140_035.flac",
+          "status": "replaced",
+          "sha256": "52b2b88087d96c8138cb29c9fa551fc6b51bbc5bf0952e773fe5a91744d92d04",
+          "previousSha256": "bfb9fed036ad537cfe530ab9c66325ab6f817f97a22be41d5ba8cd23a4d81827"
+        },
+        {
+          "file": "rec/hr_0140_045.flac",
+          "status": "replaced",
+          "sha256": "7ea2b365d3d271c706c1ea7bcc0051116c641046bc495263472906d55425a50d",
+          "previousSha256": "8ee3fb604b05512657def84dc4614b59a7ca8970126320298bacf1c5dcf9df99"
+        },
+        {
+          "file": "rec/hr_0140_054.flac",
+          "status": "replaced",
+          "sha256": "a5ceb97c5915037772ec3789eac725d13ca26f636a07d7a1508bc851cae59d9f",
+          "previousSha256": "7941c208af8f688ba4c9148b59923ef37bc7183b2cfd510d5d9a0858afc62b2a"
+        },
+        {
+          "file": "rec/hr_0141_020.flac",
+          "status": "replaced",
+          "sha256": "4897ca77d8d0d75965646dabc9cf5c0c633544756e9ffc05105858cea9489b51",
+          "previousSha256": "88868b99db16475c374ccd8d975e1fdffdae9fcdf1e95c156f2903fcd6e967ff"
+        },
+        {
+          "file": "rec/hr_0141_033.flac",
+          "status": "replaced",
+          "sha256": "56356cc1a5114e569dd31e9a7096a114693184a35b4d752af2ba1a031a0fb6ac",
+          "previousSha256": "6977bee838deb48465d4a33cac17c0fe0e6252951f5f134bb2662992c0141b0c"
+        },
+        {
+          "file": "rec/hr_0141_045.flac",
+          "status": "replaced",
+          "sha256": "fa483a6a0a0ca7db3cf59199ca650007ea794f42d40e1cc964f6d3c29911a2a5",
+          "previousSha256": "1c1dee901e16e963b69fef54bfc86163dc9717fe91ffbf272749034d7308fe24"
+        },
+        {
+          "file": "rec/hr_0141_055.flac",
+          "status": "replaced",
+          "sha256": "77e4fab1f42f9576be84d4d16151c26a409ed9c325da1891994ca770810bb53f",
+          "previousSha256": "04a231bd860918b94c35d634d3967ca626b0e032898152fd206eee513c37143a"
+        },
+        {
+          "file": "rec/hr_0145_020.flac",
+          "status": "replaced",
+          "sha256": "6b2de681df6d0b2410ef639dbf5264bfab803d18f4e97c2c637acbb333b43452",
+          "previousSha256": "4a91a68069285edfd018a67394cc041f3f21f303767f156377acb5d59991857f"
+        },
+        {
+          "file": "rec/hr_0147_030.flac",
+          "status": "replaced",
+          "sha256": "96e99b781f3c6791ba1bef5f667d2e8590e918a5293257d269addb92c2ff3f40",
+          "previousSha256": "2a7602945311073a76f630a0d8114f60e5c96ba607cb82f519df938d1c1e2904"
+        },
+        {
+          "file": "rec/hr_0151_002.flac",
+          "status": "replaced",
+          "sha256": "580a4e577d34749bfe733b168927d372c339f04a989c346592daf15a2ab44c2d",
+          "previousSha256": "6f3ba951f18d34d71ee3bd749c918a7c068635996c2580fac6043507ed3bba57"
+        },
+        {
+          "file": "rec/hr_0154_059.flac",
+          "status": "replaced",
+          "sha256": "260e8c0f3e7077c695b9ccaa948e44f8c5e5a828cf0d10d42919720a46fe7549",
+          "previousSha256": "c5775c6af348487236cf1b1b921998b1c6029340e9e644246b3ee1e9889042dd"
+        },
+        {
+          "file": "rec/lr_0117_003.flac",
+          "status": "replaced",
+          "sha256": "296ceb5484030c14913374590d70db3553acb2a1d9683f167fed33ebd493a912",
+          "previousSha256": "bf8690351868215af82f54476376fff0200267cb08f17019879849c43e32de70"
+        },
+        {
+          "file": "rec/lr_0117_020.flac",
+          "status": "replaced",
+          "sha256": "dd36b1cdc2691d37fb9456f327cb2d06d201ddf0ac66f01a01cb38a253a99b42",
+          "previousSha256": "dfc61d725ba68de4b440a883fd3e3be1daaff45d1f8b12fda686ad9140819e8d"
+        },
+        {
+          "file": "rec/lr_0117_021.flac",
+          "status": "replaced",
+          "sha256": "ea24ff5def01ca6172f5dd05ca6aedd8ce421b8688331e2c912e092c35b780c5",
+          "previousSha256": "600f7cf515637dd638447118b365254335b79ff9c420f9e60b78b99f2711e4b5"
+        },
+        {
+          "file": "rec/lr_0117_037.flac",
+          "status": "replaced",
+          "sha256": "6e31bd350081c7fa867d42f284aa0be261e4c784a1b9737887b7bfc73af56795",
+          "previousSha256": "3299eb9d48bf030916ba7a5ac60be90d33029e75c4fe9067ca1c0eb2f01a410f"
+        },
+        {
+          "file": "rec/lr_0117_046.flac",
+          "status": "replaced",
+          "sha256": "95075e3cd3c47ed3a4b57a3394a44cf789f4b836e1efc3052933a1ab09b7743f",
+          "previousSha256": "b87805354a7dbb6e5f2e5de508a98700b01c6216508fe732ed0886a478027980"
+        },
+        {
+          "file": "rec/lr_0118_012.flac",
+          "status": "replaced",
+          "sha256": "e97beae0dc7dd18878054508d8baa05bb6ccb963c70947c85f9ee473ad717dfa",
+          "previousSha256": "0e9b8ceec3ac61e6de747994f4efe339567b0f21c9539a35359dc8c4b6321859"
+        },
+        {
+          "file": "rec/lr_0118_031.flac",
+          "status": "replaced",
+          "sha256": "0b6e9b18e04b0d36ad77ff62eab8142a4ffa8058047dff094f0d2dd324400784",
+          "previousSha256": "a8036a6cd8e498bd51f92c38bf2c9750bf811b4677ba8e28946d518b5f576012"
+        },
+        {
+          "file": "rec/lr_0118_038.flac",
+          "status": "replaced",
+          "sha256": "75b7cd5fbaff4dab5c965447d26be59409a2de224f6734c83152cc9820552e28",
+          "previousSha256": "115885cd279836cdb0e16cf6448418bbab3d2f67754d2e4d822c66d3e8002063"
+        },
+        {
+          "file": "rec/lr_0118_061.flac",
+          "status": "replaced",
+          "sha256": "32315e845dbed45fd9c2434cb8106c577679fea18e44ea86d5c4ddd29fb58bef",
+          "previousSha256": "5c0b156280bee3dfc69a7716ba8637fb811b8035ffeeb310d70e55370463de3e"
+        },
+        {
+          "file": "rec/lr_0118_062.flac",
+          "status": "replaced",
+          "sha256": "dfe0b440aa411a0d8ac6b966233231a40e60a4761754c1bdc132a0ddf8d0bcf8",
+          "previousSha256": "80288efa23a24d021a70dee72ee49d200c507d6c169d36a97dab4c8a8862f5e5"
+        },
+        {
+          "file": "rec/lr_0118_070.flac",
+          "status": "replaced",
+          "sha256": "9a37f8191e49386fa832a2140a08adf267686013bb9d14efe76886e5acfd07ed",
+          "previousSha256": "10c9cf1fe3ec5c8f0c131271697bd2e366a18787e20a784fcb75a9c273502f3c"
+        },
+        {
+          "file": "rec/lr_0118_071.flac",
+          "status": "replaced",
+          "sha256": "9bdf8f42331df84371a432ad2b0ef1720924e1655fe52696f02dc8605436d6da",
+          "previousSha256": "49181d408917b358744dea4bd6520ec59503372c5775ab4f293e71e431b4cfe1"
+        },
+        {
+          "file": "rec/lr_0118_077.flac",
+          "status": "replaced",
+          "sha256": "40b538d2f4d888a99555d57be940253ff92273e50a3fd211df5fa53498174ba0",
+          "previousSha256": "38e4a79cc368d67bdec14c7ff19a1866753bebddb6041787e3c7bac2c34d1855"
+        },
+        {
+          "file": "rec/lr_0119_002.flac",
+          "status": "replaced",
+          "sha256": "c8eb41a65ffdcd420c0b13ad9d19f8ac30cbbe42b21062b664b157ce8089a6a4",
+          "previousSha256": "0adcd7249036a1838d212d0132f07c1eb145e156592fab70e103050b171da84d"
+        },
+        {
+          "file": "rec/lr_0119_017.flac",
+          "status": "replaced",
+          "sha256": "f8a71c3097d9509d7980c4ae9075a603b810fa5a6579204f5a8828121e88c082",
+          "previousSha256": "0ea67329f6fe6382db0c339625fa1a060105e30e89d9dc23f276ace181c6b89d"
+        },
+        {
+          "file": "rec/lr_0119_068.flac",
+          "status": "replaced",
+          "sha256": "0ee8fc0bf9184ebefc6eb27056fdcab89881639bd20337ea69642171bf0bd5bd",
+          "previousSha256": "a691114f164a4c275c1f90de18dbb1c23a9f3d4ee4063a79a930962573685e55"
+        },
+        {
+          "file": "rec/lr_0120_025.flac",
+          "status": "replaced",
+          "sha256": "5841586252aad30b0c1899014000d74908d9c606c193fe2ca088605391fcae7f",
+          "previousSha256": "68ba4f8eaf330f9828cd30db07453b369c10be0243497ab6d660cc4e1de46f44"
+        },
+        {
+          "file": "rec/lr_0120_027.flac",
+          "status": "replaced",
+          "sha256": "25323dbed9bd91ee017709d735b4811512ebaf7c2c176dcbbe4607bd22a4f17a",
+          "previousSha256": "8f86ca0a3f0e50259f60d7c1de63bba31309989a9b89f677ab34c6d8c14ba595"
+        },
+        {
+          "file": "rec/lr_0120_042.flac",
+          "status": "replaced",
+          "sha256": "0403295c97d82adbbbded17ed2fd0ba436c165f745688aa15689c256cf5f3164",
+          "previousSha256": "4d957f1931c0c743a594af9b33c13ce970dc3a069e782177bd42a6c34cc781be"
+        },
+        {
+          "file": "rec/lr_0120_052.flac",
+          "status": "replaced",
+          "sha256": "bae98ee868d63233ae8109463b49ee30dccd94c79f9d6b7e633f7dbd585f8d47",
+          "previousSha256": "9c9c72fa5c83a2037512f54be77b0ce68eab6359cfd8a95dbc76f928a5732d10"
+        },
+        {
+          "file": "rec/lr_0121_003.flac",
+          "status": "replaced",
+          "sha256": "86ef14447b0bbb2d296bb13362580e4e864a4a47d8630e33b33762e1b56736be",
+          "previousSha256": "d2066ceeabb0ad5e2b687f48545d728f800a4b6f0decb826e45ad7da8e6e078f"
+        },
+        {
+          "file": "rec/lr_0122_010.flac",
+          "status": "replaced",
+          "sha256": "f6d020b437fb5cb36b48eac8da1a7fdeae55e2c964c21ab5f73844731e043664",
+          "previousSha256": "d025bedcbc577431fe4a2ab649904e6dcc0cdf9b6cb1955565b7eb243f53b7ce"
+        },
+        {
+          "file": "rec/lr_0122_025.flac",
+          "status": "replaced",
+          "sha256": "de1ad600c3987c2135361e5c9d22569c41d5120ac3c6b3465fab25a949a56539",
+          "previousSha256": "14c15186fbd4b7b5135290d667715839acbc10c441d97d8f119fa6620e2d0f57"
+        },
+        {
+          "file": "rec/lr_0122_044.flac",
+          "status": "replaced",
+          "sha256": "c244459621498db9e54585773c3d1a953d9e7211f678afbf1a7bce7bb533f12f",
+          "previousSha256": "56c8ad4cbebdb7af657cdf295f7dff62ecbc749d9d2f5a07ba288fc899114e53"
+        },
+        {
+          "file": "rec/lr_0122_056.flac",
+          "status": "replaced",
+          "sha256": "0d1ccdaa6bbcd35944803de5806ad1a0fa81659b1338673e0516e74844e34623",
+          "previousSha256": "ca2fff2a0fa8e0bcad5410e76a733cd0574258924f1016820a40184a5f7da4ac"
+        },
+        {
+          "file": "rec/lr_0122_061.flac",
+          "status": "replaced",
+          "sha256": "a055082cf1826d89226f8394981d81d1ac039f73893e89809e128405d137a0b7",
+          "previousSha256": "9dbaa1107936151005f35ade2edbbf795aab76bcdc185bc8b4efa4009e93d418"
+        },
+        {
+          "file": "rec/lr_0123_012.flac",
+          "status": "replaced",
+          "sha256": "52117da35372fdec463e55704d89b4cffdebc4fdc18889232e88d889715c8fc9",
+          "previousSha256": "8ebbd1203d8c77581cfc7d99cf567c20e0b15440ae483188b2acd26bf1e83840"
+        },
+        {
+          "file": "rec/lr_0123_041.flac",
+          "status": "replaced",
+          "sha256": "b0ff17d3a9432a1ca3a2dc1eed39fbd1133347ec5aa59462146a0f468451aab0",
+          "previousSha256": "0b4084895ead1fba4da714fa3cdc94ddc20b157ccf6f8c473e9eca1983516bf0"
+        },
+        {
+          "file": "rec/lr_0123_062.flac",
+          "status": "replaced",
+          "sha256": "b60b373f96a7acd81fdd82a32952d8d7123d599a773783bc6a81cba59668d0ce",
+          "previousSha256": "9482248deb956c92da4f6c212927943847add4d1b3535bd89583895ba0363ab7"
+        },
+        {
+          "file": "rec/lr_0123_065.flac",
+          "status": "replaced",
+          "sha256": "412bb8ac7cd9a0b8a7ba69aee6085e9c8b791e787165daf88ffbce60593a3ae4",
+          "previousSha256": "a25988f21682dc38ae0bd176ba9d588e883714699a76167bac65858271b910e0"
+        },
+        {
+          "file": "rec/lr_0124_022.flac",
+          "status": "replaced",
+          "sha256": "271553546e7d5b74faf0d677e066ca36a086621d0910eed39f2481101563dce2",
+          "previousSha256": "4a29f663840a2e908ef600d1b8ddb8a0bb06438e97b362b4b9fe3174b2d7307f"
+        },
+        {
+          "file": "rec/lr_0124_025.flac",
+          "status": "replaced",
+          "sha256": "81c8ac9735acf329fe1487ca902e83e67e4acfccc91128d8e952cda786006ae3",
+          "previousSha256": "8f903a59322b4e690d8e53ec1d8bbc741480f24f954283f6a4d1dc89fc3083be"
+        },
+        {
+          "file": "rec/lr_0124_043.flac",
+          "status": "replaced",
+          "sha256": "2d34c52e9d6d1e83e153a0145f2a4a515e36baccf7f1de66ab17bc88b1748812",
+          "previousSha256": "64cc67745f5f9db5570acd5bd2e628731e7c741cf86ce1c9408a7818f0107f62"
+        },
+        {
+          "file": "rec/lr_0124_052.flac",
+          "status": "replaced",
+          "sha256": "2cb7883794eb49e1939d3a52e37f187d7d559e02427e211a569117032c3e3ca4",
+          "previousSha256": "b7e51ca8bef523597fedbf55e29f87bb380b30eb4020df1daa8d019bc4e6f5dc"
+        },
+        {
+          "file": "rec/lr_0124_063.flac",
+          "status": "replaced",
+          "sha256": "48eca2920f58f3081a82855aa6c549f3a73ef526bc1b985c7c5fba0ab6201d11",
+          "previousSha256": "812d61ef6a4261f231d4687dada44d38e2e902ee4a6a05191c45b8fc64603cd9"
+        },
+        {
+          "file": "rec/lr_0125_007.flac",
+          "status": "replaced",
+          "sha256": "0911883f153fff6659a509268cbda740b0c5293b1a9b3af8a01d2a89d3cffbc7",
+          "previousSha256": "87cde0d85b2c8a2d3bb5ea304532700142c797e2e3998aa1ed521019392a2fff"
+        },
+        {
+          "file": "rec/lr_0125_010.flac",
+          "status": "replaced",
+          "sha256": "48f8358e4ce7818b2cc5d3c6134c594524722679fce962f9ab77b36a66bcdaa7",
+          "previousSha256": "8eea6b6ccf46dbb34fe98fd29193c80c19519c394ef942233e7fbe2d170bb665"
+        },
+        {
+          "file": "rec/lr_0125_015.flac",
+          "status": "replaced",
+          "sha256": "eefcc444d36996c1712874fb51efa9b8b4ea763d019a9c38422f347443e0b93b",
+          "previousSha256": "5f5b92c1942e4ff78a4d69079a22e16a90fdae58d9d5602e84df9e6fb71ae174"
+        },
+        {
+          "file": "rec/lr_0125_028.flac",
+          "status": "replaced",
+          "sha256": "9019d3135572eacb5005e4e767fc0796bda26a9d7e0fd36adeccfbd2cac80476",
+          "previousSha256": "43593af184f700e3e871da187bc081e21b7a1030afd525c06469e90da0dad98e"
+        },
+        {
+          "file": "rec/lr_0125_035.flac",
+          "status": "replaced",
+          "sha256": "7fb42fee9a6983200e27854800cbfaa1ecc3ff2d61c5a9e0c95ebd0f37681d37",
+          "previousSha256": "f3a0264628be6bf907ddda3335310e11dad7bbc01801fefa11338d17859f03b7"
+        },
+        {
+          "file": "rec/lr_0125_044.flac",
+          "status": "replaced",
+          "sha256": "03865075a3a9a8d111d046d872d73041139fe7537bc49308d5abb0c5a6c1f167",
+          "previousSha256": "e0a835fed06be58b9bb0dc30fc454a568dd37ee8bfd99ecc37f3936edd7c89f9"
+        },
+        {
+          "file": "rec/lr_0125_047.flac",
+          "status": "replaced",
+          "sha256": "34facc45c16dd359f75344a06da2ae70bb05b5178cb837a788033323d5a8e324",
+          "previousSha256": "d1f67927d0b20fed5e455ca1098640930a6732d4ae1726ae038ca94466022920"
+        },
+        {
+          "file": "rec/lr_0125_061.flac",
+          "status": "replaced",
+          "sha256": "a93e9dbce73c3a08bb7247a5eab2976f4d1f6f5d453718be37349aa8db52c9d2",
+          "previousSha256": "112f763abe646f1609ae05b1dde0ae0c8111a8da9f031e6ae9f9936941600218"
+        },
+        {
+          "file": "rec/lr_0126_012.flac",
+          "status": "replaced",
+          "sha256": "b428d11a4746a288bbe71e9248e6b6d709022d47629f58a8e647c976ae6a488d",
+          "previousSha256": "56600c3f9d105e2a46ff90d52ab62564a045de80248b04d00f551e6758e8a83f"
+        },
+        {
+          "file": "rec/lr_0126_034.flac",
+          "status": "replaced",
+          "sha256": "d677e974c1a8478083b515fd4fa947048d818c4e7186a5af111549f1048ba77d",
+          "previousSha256": "038a6869f0ab16a65d07548f6aad0b11f19b4ebdf9a5316c216c173672c7e5b5"
+        },
+        {
+          "file": "rec/lr_0126_049.flac",
+          "status": "replaced",
+          "sha256": "1cd3161b837bd525fea424433412efd365ecbc97552c3831d1df9861ad7f1324",
+          "previousSha256": "6e5f0ffc41956ba652bff1265892e593200f1b108c6a250669345466b9c305bb"
+        },
+        {
+          "file": "rec/lr_0126_056.flac",
+          "status": "replaced",
+          "sha256": "cf0dbe5a20825dbcdf792f34c1cc9428f4af6d65ce867be207ca43e79a50ab92",
+          "previousSha256": "c6e5b10f1805f1fb852ccdb1992c5895d7f9474bab990426dbd4dca00a2baa4b"
+        },
+        {
+          "file": "rec/lr_0127_001.flac",
+          "status": "replaced",
+          "sha256": "7aad8433f5aae96f4f7eb1e99d1fc6a9106a36997a4fc6aeb0737be005f0a242",
+          "previousSha256": "7702578d095b38c855cded8df6e0e72389a3e3677c7de3359ad29ce895fe9090"
+        },
+        {
+          "file": "rec/lr_0127_022.flac",
+          "status": "replaced",
+          "sha256": "2a7d5f1b6fc70f11ac366ff7efe41bbc5e88880f199b2b719ccf4ca785f4d56e",
+          "previousSha256": "0bfd196c36e7f00cd91e96e9f75b1ab369ea913fa173129de4924046d8c48b8d"
+        },
+        {
+          "file": "rec/lr_0127_023.flac",
+          "status": "replaced",
+          "sha256": "c517375e34ffabf9b89dce08db3c4618f0828e17c58aa03253be0b494f8e475e",
+          "previousSha256": "67a79a61506f56ece450f135bc08c5e066c07cee7c3d5a6afb429baa4e229fa2"
+        },
+        {
+          "file": "rec/lr_0127_038.flac",
+          "status": "replaced",
+          "sha256": "1f19afda2aae6591bc69a44296a97002cba547fc01e3b43ce2c315f2915c5d33",
+          "previousSha256": "4bc1b155bf1b417d375f691838e61dbddfa04ac23e3f8397f35364f0cf6f1ccd"
+        },
+        {
+          "file": "rec/lr_0127_041.flac",
+          "status": "replaced",
+          "sha256": "9cf2897368c2ac0831e4bcae61cb4a2991ee0b2d87ae08f96c3362b8c74965fe",
+          "previousSha256": "826798a117441bd70f8df31bb84c9f7d305a82f3df572fd5a96c301a580596a7"
+        },
+        {
+          "file": "rec/lr_0127_053.flac",
+          "status": "replaced",
+          "sha256": "0f49a627badddfe5951d5333b39e6b18e82e0befdda1948e06f6aaa831746faf",
+          "previousSha256": "21d8cb822422d65d02870c04c5a82ca821f8a571505662f4f0b82664296ebf6c"
+        },
+        {
+          "file": "rec/lr_0127_063.flac",
+          "status": "replaced",
+          "sha256": "98ccb685ec93d4ed659a8c1a72746ea572fe5213616d59396982dfad47b83451",
+          "previousSha256": "9080af05be791147f6297b22248b0729b4c7236b9e63c6af34a7b1c17403ab12"
+        },
+        {
+          "file": "rec/lr_0128_007.flac",
+          "status": "replaced",
+          "sha256": "90a7a5e7ef043b2f1c6c3b63603492da3987da39c53be4b7a53275657789c8f8",
+          "previousSha256": "def26023f9ccaaabf714ac234fb137e7f855a7d3f7bf0ce191b0765a8035c1d4"
+        },
+        {
+          "file": "rec/lr_0128_016.flac",
+          "status": "replaced",
+          "sha256": "75cfa12c7f4fd2daa792b6ca77765602e45ce92eb8d50dba93ef16e86fea0196",
+          "previousSha256": "1dbfba9d65d30cdb84d9fcffbf6ace33eee97094328e6b8b3f39b28cbdf90d88"
+        },
+        {
+          "file": "rec/lr_0128_047.flac",
+          "status": "replaced",
+          "sha256": "3638cc7c934cf8d0b48f90237ef56382202d6ca3ca07828dacf4ab76d9e71c53",
+          "previousSha256": "f718412a1508e5805b319bdc3a84e4ea75c91060645fa877b717bd3e14991739"
+        },
+        {
+          "file": "rec/lr_0129_003.flac",
+          "status": "replaced",
+          "sha256": "65f64897c15a0800afbd4d4430491c477e03fa7a819a3d644aa87d3bce9f4df4",
+          "previousSha256": "095eb7c3419b2143f304b3c64ff2513197b473bdce6a1095dad4ad169e80252f"
+        },
+        {
+          "file": "rec/lr_0129_032.flac",
+          "status": "replaced",
+          "sha256": "b2944cc787064ef8aa01881950233e716f51c7df28ffe2b0f347f2b659eaa26c",
+          "previousSha256": "c60fdf8c5d021500ed34e8fc9ec8eca12f2af2bc3ec85a04d2321c8ffac0a24e"
+        },
+        {
+          "file": "rec/lr_0143_053.flac",
+          "status": "replaced",
+          "sha256": "30f42b634f2ac7de416c936363c5db260224ad5a027734e6c6b1c898b56c7f7c",
+          "previousSha256": "45f6e7a56f4b72a7e7c6c0bc1402f58899229c76f850f8d07f77bcdd7f3b21fe"
+        },
+        {
+          "file": "rec/lr_0143_061.flac",
+          "status": "replaced",
+          "sha256": "5b28af5c3d066684227e1c0eb08f1a847fb4ba6ad08ef6fd3414b5650638a6ba",
+          "previousSha256": "2e07e93a0f13121b9495ed758bae6e96716855f0333ff32bf219a2799590f8f8"
+        },
+        {
+          "file": "rec/lr_0149_032.flac",
+          "status": "replaced",
+          "sha256": "71da020a99c2e35042b0e6e0603959f5d89024821d6556e293be5c481b064af9",
+          "previousSha256": "cb02aeaaf5c8d06b57fb8401b37c28120d1930f004fcfd19e31b075b5e08e190"
+        },
+        {
+          "file": "rec/lr_0152_021.flac",
+          "status": "replaced",
+          "sha256": "cc49edff2ba973ba759441f2bff28ffd3ed54261b380b8903db7b5f6ecd1e892",
+          "previousSha256": "c7ccbb77bdffbba3b01c59485faf0167b9563bfa1b4d9c5be5f6923d5cf8d792"
+        },
+        {
+          "file": "rec/lr_0152_022.flac",
+          "status": "replaced",
+          "sha256": "292b1de1eee35c3d124c80bb59097007d997745a2f50b73b63e1114eee289077",
+          "previousSha256": "329a533ff8ecc6fb3f8226dd3ed3821f8071f5b59d2a4d22458e00378b18b57f"
+        },
+        {
+          "file": "rec/lr_0153_007.flac",
+          "status": "added",
+          "sha256": "c1f3bd1ddb7843182860d52d6d8e6bfca25737c7572fb7203c2a0ce1f23e9503",
+          "previousSha256": null
+        },
+        {
+          "file": "rec/lr_0153_020.flac",
+          "status": "added",
+          "sha256": "1b17e0d06321a41eba28d43b38d14aa4b9ef616c45d96ec97ba6bda07c64d526",
+          "previousSha256": null
+        },
+        {
+          "file": "rec/lr_0153_027.flac",
+          "status": "added",
+          "sha256": "4c11783843afa479182f31f69e4e20ca4b22dba8db104f16010e67e3c553421e",
+          "previousSha256": null
+        },
+        {
+          "file": "rec/lr_0153_030.flac",
+          "status": "added",
+          "sha256": "0204a2d7e85efd0ed24662562bde4572faded4e921782e2f03c9586684193f3f",
+          "previousSha256": null
+        },
+        {
+          "file": "rec/lr_0153_052.flac",
+          "status": "replaced",
+          "sha256": "38f8fef8020c4811616bb9169fac8aaa3b5ddfcc3c5c29a95e84c069741f0289",
+          "previousSha256": "2f971c6df02ea8de63201b96021526350879e83807f8dc31f1009be9520dee28"
+        },
+        {
+          "file": "rec/lr_0153_070.flac",
+          "status": "replaced",
+          "sha256": "193f2f80b37d6d251eb9c1387dacbf52acbae8d6ed0730ab97929c4a59ad5fb6",
+          "previousSha256": "977a79bede4bf2a5a7df891e21dd849aa48af9058f4227ad173516c0162f8e89"
+        },
+        {
+          "file": "rec/lr_0156_006.flac",
+          "status": "replaced",
+          "sha256": "ded160e61035c939755d622dfadf072c78c12695591be79a533889f075591630",
+          "previousSha256": "72166503c981a8c6e793e20378d95989b5c3294c9e7419eff52c9a0331f83867"
+        },
+        {
+          "file": "rec/lr_0156_009.flac",
+          "status": "replaced",
+          "sha256": "8a309d0dbf7c0f42a74b7998a62ee64e6b2df6e257dcf9e09954164354528f3e",
+          "previousSha256": "6131a4cc6d7b7b604d781516d9830236773b96b2e762ea2f860a6c679f33837a"
+        },
+        {
+          "file": "rec/lr_0156_010.flac",
+          "status": "replaced",
+          "sha256": "c9b0275c1db15a1b61092559efb7a2daff0bd1db101042219618a2213f47560c",
+          "previousSha256": "8e903da450f8c1daf49100203a07d18141a73ff438444dc9b1101a0773f2bac2"
+        },
+        {
+          "file": "rec/lr_0156_019.flac",
+          "status": "replaced",
+          "sha256": "9057a65b04441aced4bd426436ceb66bd161a6d1523d61ec271c6f27e9259fde",
+          "previousSha256": "9c15076054335ab7c2d35a9a0a8012db3aae562f44de8194eb9d11b9a624722c"
+        },
+        {
+          "file": "rec/lr_0156_021.flac",
+          "status": "replaced",
+          "sha256": "f89cd5e8fc99b0660228e12065b59aaaddb189ba4493b380d91b610374c7385b",
+          "previousSha256": "8898b03db7a7463d97877875211af5bc325e8ba697f50e8b1d55218db43d502b"
+        },
+        {
+          "file": "rec/lr_0156_030.flac",
+          "status": "added",
+          "sha256": "bfc1702cb0fbfb037d87546d69f589e09bb44c537b343b25673d3d00ae175b7a",
+          "previousSha256": null
+        },
+        {
+          "file": "rec/lr_0156_043.flac",
+          "status": "added",
+          "sha256": "b87d0010a41768e1e26ee2a1439c5479b4dd06f0b8cc83033ef2c9b7004c0310",
+          "previousSha256": null
+        },
+        {
+          "file": "rec/lr_0156_047.flac",
+          "status": "added",
+          "sha256": "1cfe40854b80315ac63526a28ab61b361bfe98bdc05e04afe2db87113e83d6fd",
+          "previousSha256": null
+        }
+      ],
+      "decodeErrors": []
+    }
+  ],
+  "activeRecordings": 2813,
+  "quarantinedRecordings": 16,
+  "brokenList": "rec/broken/NEU_AUFNEHMEN.txt",
+  "receivedRecordings": 2829
 }
