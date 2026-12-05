@@ -37,6 +37,11 @@ Die Stammdaten als CSV liegen unter `web/downloads/`, die FLAC-Aufnahmen unter
 Über **Code → Download ZIP** lässt sich der gesamte Stand herunterladen.
 Für wissenschaftliche Arbeiten bitte den verwendeten Commit angeben.
 
+Unter `web/downloads/` liegt auch die automatisch gesetzte A4-Druckausgabe
+als PDF. Sie verwendet denselben freigegebenen Textstand wie die Website,
+ohne automatisch erzeugte Themen oder Suchbegriffe. Für beidseitigen Druck
+100 % Größe und Wenden an der langen Kante wählen.
+
 Eine noch nicht zugeordnete Aufnahme bleibt unter `web/audio/unassigned/`
 erhalten und zählt nicht als vertonter Eintrag. Der [Import-Prüfbericht](RECORDINGS_IMPORT.json)
 dokumentiert die Lieferung vom 25.10.2026, übersprungene bytegleiche Dubletten
