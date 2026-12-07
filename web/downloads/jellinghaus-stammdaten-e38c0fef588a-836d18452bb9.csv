@@ -970,7 +970,7 @@ hr_0130_043;hāwer, m.;Hafer;hāwer, m.;Hafer;52;hāwer, m.=Hafer 52.;130;b;;no;
 hr_0130_044;heffen;keuchen;heffen;keuchen;51, 95;heffen=keuchen 51, 95.;130;b;;no;confirmed;;no
 hr_0130_045;hegge, f.;Waldsaum, Hag;hegge, f.;Waldsaum, Hag;9, 74;hegge, f.=Waldsaum, Hag 9, 74.;130;b;;no;confirmed;;no
 hr_0130_046;hecht, n.;das Bund;hecht, n.;das Bund;73;hecht, n.=das Bund 73.;130;b;;no;confirmed;;no
-hr_0130_047;hek, hecke, n.;Pforte, Hofthür;hek, hecke, n.;Pforte, Hofthür;73;hek, hecke, n.=Pforte, Hofthür 73.;130;b;hek;no;confirmed;;no
+hr_0130_047;hek, hecke, n.;Pforte, Hofthür;hek, hecke, n.;Pforte, Hoftür;73;hek, hecke, n.=Pforte, Hofthür 73.;130;b;hek;no;confirmed;;no
 hr_0130_048;hemstrich;heiser;hemstrich;heiser;;hemstrich=heiser.;130;b;;no;confirmed;;no
 hr_0130_049;hengede, f.;Thürangel;hengede, f.;Türangel;;hengede, f.=Thürangel.;130;b;;no;confirmed;;no
 hr_0130_050;heorn, f.;"Hure; „heorn un sneorn“=Huren und Landstreicher";heorn, f.;"Hure; „heorn un sneorn“=Huren und Landstreicher";33;"heorn, f.=Hure; „heorn un sneorn“=Huren und Landstreicher 33.";130;b;;no;corrected;;no
@@ -2596,11 +2596,11 @@ lr_0152_042;teo, to;zu;teo, to;zu;33;teo, to=zu 33.;152;b;;no;;;no
 lr_0152_043;teobast, m.;ein zäher Bursche.;teobast, m.;ein zäher Bursche;;teobast, m.=ein zäher Bursche.;152;b;;no;;;no
 lr_0152_044;teobastich;zähe;teobastich;zähe;33;teobastich=zähe 33.;152;b;;no;;;no
 lr_0152_045;teofluijjen;aufputzen, „zurichten“ (ironisch), besudeln;teofluijjen;aufputzen, „zurichten“ (ironisch), besudeln.;68;teofluijjen=aufputzen, „zurichten“ (ironisch), besudeln 68.;152;b;;no;;;no
-lr_0152_046;teogīben;aufgeben, eine Thätigkeit.;teogīben;aufgeben, eine Thätigkeit;;teogīben=aufgeben, eine Thätigkeit.;152;b;;no;;;no
+lr_0152_046;teogīben;aufgeben, eine Thätigkeit.;teogīben;aufgeben, eine Tätigkeit;;teogīben=aufgeben, eine Thätigkeit.;152;b;;no;;;no
 lr_0152_047;teoken;künftig, „teoken wieke“;teoken;künftig, „teoken wieke“.;57, 85;teoken=künftig, „teoken wieke“ 57, 85.;152;b;;no;;;no
 lr_0152_048;teokuomen;angehören, „wän küms diu teo?“=Wessen Kind bist du?;teokuomen;angehören, „wän küms diu teo?“=Wessen Kind bist du?;;teokuomen=angehören, „wän küms diu teo?“=Wessen Kind bist du?;152;b;;no;;;no
 lr_0152_049;teospriaken;besuchen.;teospriaken;besuchen;;teospriaken=besuchen.;152;b;;no;;;no
-lr_0152_050;tiamen;zähmen, über's Herz bringen;tiamen;zähmen, über's Herz bringen;97;tiamen=zähmen, über's Herz bringen 97.;152;b;;no;;;no
+lr_0152_050;tiamen;zähmen, über's Herz bringen;tiamen;zähmen, übers Herz bringen;97;tiamen=zähmen, über's Herz bringen 97.;152;b;;no;;;no
 lr_0152_051;tiar, m.;Theer;tiar, m.;Theer;36;tiar, m.=Theer 36.;152;b;;no;;;no
 lr_0152_052;tiaren;1) zehren, 2) theeren;tiaren;1) zehren, 2) theeren;36, 97;tiaren=1) zehren, 2) theeren 36, 97.;152;b;;no;;;no
 lr_0152_053;tiargen (oder tiagen?);hetzen, reizen;tiargen (oder tiagen?);hetzen, reizen;36, 97;tiargen (oder tiagen?)=hetzen, reizen 36, 97.;152;b;;no;;;no
