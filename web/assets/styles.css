@@ -208,6 +208,8 @@ footer p { margin: 0; }
 .dialog-body { padding: clamp(1.5rem, 5vw, 3rem); }
 .dialog-body h2 { padding-right: 2.5rem; font-size: 2rem; }
 .dialog-target { margin: .4rem 0 1.8rem; color: var(--muted); font-size: 1.05rem; }
+.dialect-note { margin: 1.5rem 0; padding: 1rem 1.15rem; border-left: 3px solid var(--accent); background: var(--cream); font-size: .95rem; line-height: 1.6; }
+.dialect-note p { margin: .35rem 0 0; }
 .dialog-body h3 { margin: 2rem 0 .4rem; font-family: system-ui, sans-serif; font-size: 1rem; }
 .detail-grid { display: grid; grid-template-columns: 9rem 1fr; margin: 1.5rem 0; border-top: 1px solid var(--line); }
 .detail-grid dt, .detail-grid dd { margin: 0; padding: .7rem 0; border-bottom: 1px solid var(--line); }

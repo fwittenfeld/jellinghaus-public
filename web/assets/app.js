@@ -243,6 +243,10 @@ function showDetails(entry) {
       <p class="eyebrow">Wörterbucheintrag · Seite ${escapeHtml(entry.page)}</p>
       <h2 id="dialogTitle">${sourceHtml(entry)}</h2>
       <p class="dialog-target">${targetHtml(entry)}</p>
+      ${entry.potentiallyNonWallenbrueck === true ? `<aside class="dialect-note" aria-label="Örtliche Zuordnung unsicher">
+        <strong>Örtliche Zuordnung unsicher</strong>
+        <p>Die Wortformen dieses Eintrags sind möglicherweise kein Wallenbrücker Platt.</p>
+      </aside>` : ""}
       <h3>Schreibweise in der Buchvorlage</h3>
       <dl class="detail-grid">${rows.map(([label, value]) => `<dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd>`).join("")}</dl>
       <a class="text-link" href="${escapeHtml(entry.archiveUrl)}" target="_blank" rel="noopener">Buchseite im Internet Archive öffnen <span aria-hidden="true">↗</span></a>
